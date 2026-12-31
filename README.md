@@ -1,106 +1,76 @@
-# Douglas Nunes da Silva
+# Currículo e Portfólio - Douglas Nunes da Silva
 
-<div align="center">
+Repositório do meu currículo em página única A4 (em português e inglês) e do meu portfólio web publicado no GitHub Pages.
 
-[![Portfólio Web](https://img.shields.io/badge/Portfólio_Web-Live_Demo-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://douglaxn.github.io/curriculo/)
-[![Download CV PDF](https://img.shields.io/badge/Currículo-Download_PDF-DC382D?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](./curriculo_douglas_nunes.pdf)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Perfil_Profissional-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/douglas-nunes-da-silva-78a95319b)
-[![Lattes](https://img.shields.io/badge/Lattes_CNPq-8276138975780850-004A80?style=for-the-badge&logo=researchgate&logoColor=white)](http://lattes.cnpq.br/8276138975780850)
+- **Portfólio web:** [douglaxn.github.io/curriculo](https://douglaxn.github.io/curriculo/)
+- **Currículo PDF (Português):** [curriculo_douglas_nunes.pdf](./curriculo_douglas_nunes.pdf)
+- **Resume PDF (English):** [curriculo_douglas_nunes_en.pdf](./curriculo_douglas_nunes_en.pdf)
 
-<p align="center">
-  <strong>Discente do Bacharelado em Tecnologia da Informação (IMD / UFRN)</strong><br>
-  Desenvolvimento de Microsserviços · Sistemas Multi-Agente & IA · Engenharia de Dados & Bioinformática<br>
-  <em>Natal, Rio Grande do Norte, Brasil</em>
-</p>
+## Sobre
 
-</div>
+Sou estudante do Bacharelado em Tecnologia da Informação no Instituto Metrópole Digital (IMD/UFRN) e formado como Técnico em Tecnologia da Informação pelo IFRN.
 
----
+Atualmente atuo em duas frentes:
 
-## 📌 Sobre
+- **Projeto HUBBI-IA (IMD/UFRN, Hubbi Tecnologia e FUNPEC):** Engenheiro de Dados Júnior na coleta, tratamento, padronização e validação de catálogos automotivos, implementação de conectores e pipelines ETL, estruturação de bases para modelos de autodiagnóstico veicular e geração de indicadores de qualidade de dados.
+- **SEFAZ-RN (COTIN):** Estagiário em Ciência de Dados e Inteligência Artificial no desenvolvimento e manutenção de microsserviços em Python e Node.js, agentes em LangGraph integrados via FastMCP, pipelines de classificação fiscal com BERT/MLflow e automações integradas ao Oracle Database (PL/SQL).
 
-Repositório central do meu **Curriculum Vitae** e **Portfólio Técnico**. Contém o código-fonte da versão para impressão calibrada em página única A4, o documento compilado em PDF de alta resolução e a versão web interativa disponibilizada via GitHub Pages.
+Também atuei como bolsista de Iniciação Científica (PIBIC/PROPESQ) no Centro Multiusuário de Bioinformática (BioME/UFRN), trabalhando com análise de transcriptômica (RNA-seq), modelagem de redes gênicas em R e administração de servidores Linux de alto desempenho.
 
-Atualmente atuo como estagiário em Ciência de Dados e Inteligência Artificial na **SEFAZ-RN (COTIN)**, desenvolvendo microsserviços, mensageria assíncrona e orquestração de agentes autônomos para automação tributária. Em paralelo, sou pesquisador de Iniciação Científica (PIBIC/PROPESQ) no **Centro Multiusuário de Bioinformática (BioME / UFRN)**, trabalhando com análise de dados de transcriptômica (RNA-seq) e suporte a ambientes Linux de alta performance (HPC).
+## Tecnologias utilizadas
 
----
-
-## 🛠️ Stack Tecnológica
-
-<div align="center">
-
-| Categoria | Tecnologias |
+| Área | Ferramentas |
 | :--- | :--- |
-| **Linguagens** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=black) ![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white) ![PL/SQL](https://img.shields.io/badge/PL%2FSQL-F80000?style=flat-square&logo=oracle&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white) |
-| **Backend & APIs** | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white) ![Express](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white) ![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black) ![WebSockets](https://img.shields.io/badge/WebSockets-010101?style=flat-square&logo=socketdotio&logoColor=white) |
-| **IA, Multi-Agente & MLOps** | ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![FastMCP](https://img.shields.io/badge/FastMCP-SSE-6366F1?style=flat-square) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![Hugging Face](https://img.shields.io/badge/Hugging_Face-BERT-FFD21E?style=flat-square&logo=huggingface&logoColor=black) ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white) |
-| **Bancos, Cache & Mensageria** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle_DB-F80000?style=flat-square&logo=oracle&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white) ![ChromaDB](https://img.shields.io/badge/ChromaDB-Vetorial-red?style=flat-square) |
-| **DevOps & Infraestrutura** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Docker Compose](https://img.shields.io/badge/Compose-2496ED?style=flat-square&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) |
+| **Linguagens** | Python, SQL, PL/SQL, R, Shell Script (Bash), JavaScript (Node.js) |
+| **Engenharia de Dados e ETL** | Pandas, NumPy, Regex, RapidFuzz, Apache Airflow, Qualidade de Dados, Jupyter, Matplotlib, Seaborn |
+| **Machine Learning e MLOps** | PyTorch, Hugging Face (BERT), Scikit-Learn, LightGBM, XGBoost, Sentence-Transformers, Otimização Bayesiana, MLflow |
+| **NLP e Sistemas Inteligentes** | LangGraph, FastMCP (SSE), ChromaDB, RAG, Busca Semântica, NLTK, Anonimização LGPD |
+| **Bancos, Filas e APIs** | PostgreSQL, Oracle Database (PL/SQL), Redis, RabbitMQ (AMQP), SQLite, FastAPI, Flask-RESTX (Swagger), Pydantic, SQLAlchemy, Streamlit, Plotly |
+| **DevOps, Testes e Bioinformática** | Docker, Docker Compose, Kubernetes, Git, GitLab CI/CD, Linux, pytest, Ruff, Selenium, RNA-seq |
 
-</div>
-
----
-
-## 🚀 Principais Projetos em Destaque
-
-### 1. [Arquitetura Multiagentes & Servidor FastMCP](https://douglaxn.github.io/curriculo/) `[Produção]`
-* Plataforma distribuída de microsserviços em Python e LangGraph orquestrada via servidor FastMCP com Server-Sent Events (SSE).
-* Suporte a mensageria assíncrona com RabbitMQ, cache distribuído e controle de estado em Redis, telemetria de experimentos em MLflow e empacotamento com Docker Compose.
-
-### 2. [Agente Odin (Atendimento Corporativo)](https://douglaxn.github.io/curriculo/) `[Produção]`
-* Assistente corporativo para auditores fiscais integrado aos canais oficiais Mattermost e WhatsApp (Node.js/Baileys).
-* Suporte a WebSockets bidirecionais, consultas automatizadas a bases internas e integração contínua via FastMCP.
-
-### 3. [Agente EFD (Consultoria Tributária SPED)](https://douglaxn.github.io/curriculo/) `[Produção]`
-* Consultor tributário especializado em Escrituração Fiscal Digital (EFD / ICMS) com grafos direcionados em LangGraph.
-* Recuperação semântica de regulamentos em ChromaDB e fundamentação oficial para respostas fiscais auditadas.
-
-### 4. [Agente Talita (Portal UVT)](https://douglaxn.github.io/curriculo/) `[Portal UVT · Homolog]`
-* Assistente virtual voltado ao atendimento do cidadão no Portal UVT da SEFAZ-RN.
-* Busca contextual sobre a legislação estadual via ChromaDB, normalização de texto, categorização de demandas e módulo de anonimização de dados em conformidade com a LGPD.
-
-### 5. [Agente Sofia (Triagem em Postos Fiscais)](https://douglaxn.github.io/curriculo/) `[Em Desenvolvimento]`
-* Bot no Telegram projetado para motoristas e transportadores de cargas em postos de fiscalização de fronteira.
-* Leitura e decodificação de NF-e via QR Code (visão computacional com `pyzbar`), validação cadastral no banco Oracle (SIGAT), feedback por áudio sintético (gTTS) e checagem de proximidade por Haversine.
-
-### 6. [Pesquisa em Bioinformática & Genômica Computacional](https://douglaxn.github.io/curriculo/) `[BioME / UFRN]`
-* Pipelines de análise de transcriptômica (RNA-seq) e modelagem de redes gênicas (*TreeAndLeaf* e redes booleanas) em R e Shell Script sob orientação do Prof. Rodrigo Dalmolin.
-* Parametrização e administração de servidores Linux de alta performance (HPC) dedicados a genômica computacional sob orientação do Prof. Jorge Estefano.
-
----
-
-## 📁 Estrutura do Repositório
+## Estrutura do repositório
 
 ```text
 curriculo/
-├── README.md                     # Apresentação executiva do repositório
-├── index.html                    # Portfólio web interativo (Dark Mode / GitHub Pages)
-├── curriculo_douglas_nunes.html  # Código-fonte do CV calibrado para impressão A4
-└── curriculo_douglas_nunes.pdf   # Versão oficial compilada em PDF (Página Única A4)
+├── index.html                      # Portfólio web (GitHub Pages)
+├── curriculo_douglas_nunes.html    # Código-fonte do currículo A4 em português
+├── curriculo_douglas_nunes.pdf     # PDF compilado em português (1 página A4)
+├── curriculo_douglas_nunes_en.html # Código-fonte do currículo A4 em inglês
+├── curriculo_douglas_nunes_en.pdf  # PDF compilado em inglês (1 página A4)
+└── README.md                       # Documentação do repositório
 ```
 
----
+## Requisitos e geração dos PDFs
 
-## 🖨️ Como Compilar / Imprimir o PDF
+Os arquivos `curriculo_douglas_nunes.html` e `curriculo_douglas_nunes_en.html` são páginas estáticas (HTML e CSS puro, sem build ou dependências externas além da fonte `Plus Jakarta Sans` carregada via Google Fonts) calibradas para caber em uma única folha A4.
 
-O arquivo `curriculo_douglas_nunes.html` foi cuidadosamente diagramado para caber exatamente em **uma página A4**, com regras `@page` e tipografia calibrada:
+### Pelo navegador
 
-1. Abra o arquivo [curriculo_douglas_nunes.html](./curriculo_douglas_nunes.html) no Google Chrome ou Microsoft Edge.
-2. Pressione `Ctrl + P` (Imprimir).
-3. Selecione o destino: **Salvar como PDF**.
-4. Configure:
-   * **Tamanho do papel:** A4
-   * **Margens:** Personalizadas (ou Padrão)
-   * **Gráficos de segundo plano:** Marcado (ativado)
-5. Clique em **Salvar**.
+1. Abra [curriculo_douglas_nunes.html](./curriculo_douglas_nunes.html) ou [curriculo_douglas_nunes_en.html](./curriculo_douglas_nunes_en.html) no Google Chrome ou Microsoft Edge.
+2. Clique em **Imprimir / Salvar PDF** (ou pressione `Cmd + P` / `Ctrl + P`).
+3. Escolha **Salvar como PDF**, tamanho **A4**, com a opção **Gráficos de segundo plano** ativada.
 
-Ou simplesmente faça o download do arquivo pré-compilado: **[curriculo_douglas_nunes.pdf](./curriculo_douglas_nunes.pdf)**.
+### Pela linha de comando (macOS com Google Chrome)
 
----
+```bash
+"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" \
+  --headless=new --disable-gpu --no-pdf-header-footer \
+  --print-to-pdf="curriculo_douglas_nunes.pdf" \
+  "file://$(pwd)/curriculo_douglas_nunes.html"
 
-## 📬 Contato
+"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" \
+  --headless=new --disable-gpu --no-pdf-header-footer \
+  --print-to-pdf="curriculo_douglas_nunes_en.pdf" \
+  "file://$(pwd)/curriculo_douglas_nunes_en.html"
+```
+
+## Contato
 
 - **E-mail:** [douglas.nunes.132@ufrn.edu.br](mailto:douglas.nunes.132@ufrn.edu.br)
-- **LinkedIn:** [linkedin.com/in/douglas-nunes-da-silva-78a95319b](https://linkedin.com/in/douglas-nunes-da-silva-78a95319b)
-- **GitHub:** [@DouglaxN](https://github.com/DouglaxN)
-- **Currículo Lattes:** [8276138975780850](http://lattes.cnpq.br/8276138975780850)
+- **LinkedIn:** [linkedin.com/in/douglas-nunes-da-silva-78a95319b](https://www.linkedin.com/in/douglas-nunes-da-silva-78a95319b/)
+- **GitHub:** [github.com/DouglaxN](https://github.com/DouglaxN)
+- **Lattes:** [lattes.cnpq.br/8276138975780850](http://lattes.cnpq.br/8276138975780850)
+
+## Status do projeto
+
+Em manutenção contínua conforme novas experiências e projetos.

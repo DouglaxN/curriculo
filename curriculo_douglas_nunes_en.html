@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume - Douglas Nunes da Silva</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #0f172a;
+            --accent: #1d4ed8;
+            --accent-soft: #eff6ff;
+            --text-main: #334155;
+            --text-dark: #0f172a;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --card-bg: #f8fafc;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        @page {
+            size: A4 portrait;
+            margin: 5.5mm 9mm;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            color: var(--text-main);
+            background-color: #f1f5f9;
+            line-height: 1.32;
+            font-size: 8.6pt;
+            -webkit-print-color-adjust: exact;
+            print-color-adjust: exact;
+        }
+
+        .screen-toolbar {
+            background: #0f172a;
+            color: #ffffff;
+            padding: 9px 20px;
+            margin-bottom: 18px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .toolbar-inner {
+            max-width: 210mm;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 8.8pt;
+        }
+
+        .toolbar-link {
+            color: #cbd5e1;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-weight: 600;
+        }
+
+        .toolbar-link:hover {
+            color: #60a5fa;
+        }
+
+        .toolbar-right {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .print-btn {
+            background: #2563eb;
+            color: #ffffff;
+            border: none;
+            padding: 6px 14px;
+            border-radius: 6px;
+            font-size: 8.5pt;
+            font-weight: 700;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            cursor: pointer;
+        }
+
+        .print-btn:hover {
+            background: #1d4ed8;
+        }
+
+        .resume-page {
+            max-width: 210mm;
+            margin: 0 auto 20px auto;
+            background: #ffffff;
+            padding: 14px 18px;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+            border-radius: 6px;
+        }
+
+        .header {
+            padding-bottom: 5.5px;
+            border-bottom: 1.5px solid var(--border);
+            margin-bottom: 6px;
+        }
+
+        .name {
+            font-size: 17.5pt;
+            font-weight: 800;
+            color: var(--primary);
+            letter-spacing: -0.4px;
+            line-height: 1.1;
+        }
+
+        .role-tagline {
+            font-size: 9.1pt;
+            font-weight: 600;
+            color: var(--accent);
+            margin-top: 2px;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .badge {
+            background-color: var(--accent-soft);
+            color: var(--accent);
+            padding: 1px 6px;
+            border-radius: 4px;
+            font-size: 7.5pt;
+            font-weight: 700;
+            border: 1px solid #bfdbfe;
+        }
+
+        .contacts-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 4px 5px;
+            margin-top: 5px;
+            font-size: 7.55pt;
+        }
+
+        .contact-item {
+            display: inline-flex;
+            align-items: center;
+            gap: 3.5px;
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            padding: 1.5px 5.5px;
+            border-radius: 4px;
+            color: var(--text-muted);
+        }
+
+        .contact-item a {
+            color: var(--text-dark);
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .contact-item a:hover {
+            color: var(--accent);
+        }
+
+        .icon-svg {
+            width: 11px;
+            height: 11px;
+            stroke: var(--accent);
+            stroke-width: 2.1;
+            fill: none;
+            flex-shrink: 0;
+        }
+
+        .section {
+            margin-bottom: 5.5px;
+        }
+
+        .section-title {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            font-size: 9pt;
+            font-weight: 800;
+            color: var(--primary);
+            text-transform: uppercase;
+            letter-spacing: 0.6px;
+            margin-bottom: 3.5px;
+            padding-bottom: 1.5px;
+            border-bottom: 1.2px solid var(--border);
+        }
+
+        .section-icon {
+            width: 11.5px;
+            height: 11.5px;
+            stroke: var(--accent);
+            fill: none;
+            stroke-width: 2.2;
+        }
+
+        .summary-text {
+            color: var(--text-main);
+            text-align: justify;
+            line-height: 1.32;
+            background-color: var(--card-bg);
+            border-left: 3px solid var(--accent);
+            border-top: 1px solid #f1f5f9;
+            border-right: 1px solid #f1f5f9;
+            border-bottom: 1px solid #f1f5f9;
+            padding: 4px 8px;
+            border-radius: 0 4px 4px 0;
+            font-size: 8.1pt;
+        }
+
+        .exp-item {
+            margin-bottom: 4.5px;
+            padding-left: 9px;
+            border-left: 1.6px solid var(--border);
+            position: relative;
+        }
+
+        .exp-item:last-child {
+            margin-bottom: 1px;
+        }
+
+        .exp-item::before {
+            content: '';
+            position: absolute;
+            left: -4px;
+            top: 4.5px;
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background-color: var(--accent);
+            box-shadow: 0 0 0 1.5px #ffffff;
+        }
+
+        .exp-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            gap: 8px;
+        }
+
+        .exp-org {
+            font-size: 8.7pt;
+            font-weight: 700;
+            color: var(--text-dark);
+        }
+
+        .exp-date {
+            font-size: 7.7pt;
+            font-weight: 600;
+            color: var(--text-muted);
+            white-space: nowrap;
+        }
+
+        .exp-role {
+            font-size: 8pt;
+            font-weight: 600;
+            color: var(--accent);
+            margin-bottom: 1.5px;
+        }
+
+        .bullet-list {
+            list-style: none;
+            margin-top: 1px;
+        }
+
+        .bullet-list li {
+            position: relative;
+            padding-left: 10px;
+            margin-bottom: 1.5px;
+            color: var(--text-main);
+            text-align: justify;
+            font-size: 7.9pt;
+            line-height: 1.26;
+        }
+
+        .bullet-list li:last-child {
+            margin-bottom: 0;
+        }
+
+        .bullet-list li::before {
+            content: '•';
+            position: absolute;
+            left: 1px;
+            color: var(--accent);
+            font-weight: bold;
+        }
+
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 4.5px;
+            margin-top: 2px;
+        }
+
+        .project-card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border);
+            border-top: 2px solid var(--accent);
+            border-radius: 4px;
+            padding: 4.5px 7px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .project-title {
+            font-size: 8.2pt;
+            font-weight: 700;
+            color: var(--text-dark);
+            margin-bottom: 1.5px;
+        }
+
+        .project-desc {
+            font-size: 7.4pt;
+            color: var(--text-main);
+            margin-bottom: 3.5px;
+            line-height: 1.25;
+        }
+
+        .tech-pills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2.5px;
+            margin-top: auto;
+        }
+
+        .pill {
+            background-color: #ffffff;
+            border: 1px solid #cbd5e1;
+            color: #1e293b;
+            font-size: 6.5pt;
+            font-weight: 600;
+            padding: 0.5px 4px;
+            border-radius: 3px;
+        }
+
+        .skills-box {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 4px;
+            padding: 4.5px 8px;
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+        }
+
+        .skill-line {
+            display: flex;
+            font-size: 7.8pt;
+            line-height: 1.26;
+            padding-bottom: 1.5px;
+            border-bottom: 1px dashed #e2e8f0;
+        }
+
+        .skill-line:last-child {
+            border-bottom: none;
+            padding-bottom: 0;
+        }
+
+        .skill-cat {
+            width: 152px;
+            font-weight: 700;
+            color: var(--primary);
+            flex-shrink: 0;
+        }
+
+        .skill-cat::after {
+            content: ':';
+        }
+
+        .skill-items {
+            color: var(--text-main);
+            flex: 1;
+        }
+
+        .edu-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 5px;
+        }
+
+        .edu-card {
+            background: #ffffff;
+            border: 1px solid var(--border);
+            border-left: 2.5px solid var(--accent);
+            border-radius: 4px;
+            padding: 3.5px 8px;
+        }
+
+        .edu-title {
+            font-size: 8.2pt;
+            font-weight: 700;
+            color: var(--text-dark);
+        }
+
+        .edu-inst {
+            font-size: 7.6pt;
+            color: var(--accent);
+            font-weight: 600;
+            margin-top: 0.5px;
+        }
+
+        .edu-date {
+            font-size: 7.3pt;
+            color: var(--text-muted);
+            margin-top: 0.5px;
+        }
+
+        @media print {
+            body {
+                background: #ffffff;
+                font-size: 8.6pt;
+            }
+            .no-print {
+                display: none !important;
+            }
+            .resume-page {
+                box-shadow: none;
+                padding: 0;
+                width: 100%;
+                max-width: 100%;
+                margin: 0;
+                border-radius: 0;
+            }
+            .exp-item,
+            .project-card,
+            .edu-card {
+                page-break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="screen-toolbar no-print">
+        <div class="toolbar-inner">
+            <a href="index.html" class="toolbar-link">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+                Back to Portfolio
+            </a>
+            <div class="toolbar-right">
+                <a href="curriculo_douglas_nunes.html" class="toolbar-link">Versão em Português</a>
+                <button onclick="window.print()" class="print-btn">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="6 9 6 2 18 2 18 9"></polyline><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><rect x="6" y="14" width="12" height="8"></rect></svg>
+                    Print / Save PDF
+                </button>
+            </div>
+        </div>
+    </div>
+
+<div class="resume-page">
+
+    <header class="header">
+        <h1 class="name">Douglas Nunes da Silva</h1>
+        <div class="role-tagline">
+            B.S. Student in Information Technology
+            <span class="badge">IMD / UFRN</span>
+        </div>
+
+        <div class="contacts-grid">
+            <div class="contact-item">
+                <svg class="icon-svg" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                <span>Natal, RN, Brazil</span>
+            </div>
+            <div class="contact-item">
+                <svg class="icon-svg" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                <a href="mailto:douglas.nunes.132@ufrn.edu.br">douglas.nunes.132@ufrn.edu.br</a>
+            </div>
+            <div class="contact-item">
+                <svg class="icon-svg" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                <a href="https://github.com/DouglaxN" target="_blank">github.com/DouglaxN</a>
+            </div>
+            <div class="contact-item">
+                <svg class="icon-svg" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                <a href="https://www.linkedin.com/in/douglas-nunes-da-silva-78a95319b/" target="_blank">in/douglas-nunes-da-silva-78a95319b</a>
+            </div>
+            <div class="contact-item">
+                <svg class="icon-svg" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+                <a href="http://lattes.cnpq.br/8276138975780850" target="_blank">Lattes: 8276138975780850</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="section">
+        <h2 class="section-title">
+            <svg class="section-icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><polygon points="12 6 12 12 16 14"></polygon></svg>
+            Summary
+        </h2>
+        <div class="summary-text">
+            Information Technology undergraduate at IMD/UFRN with a technical degree in IT from IFRN. Currently working as a Junior Data Engineer on the HUBBI-IA project (IMD/UFRN and Hubbi) and as a Data Science and AI Intern at SEFAZ-RN, building ETL pipelines, data quality routines, machine learning workflows, MLOps tracking, and Python microservices. Previously worked in undergraduate research at BioME/UFRN analyzing biological data (RNA-seq) with R and Linux.
+        </div>
+    </section>
+
+    <section class="section">
+        <h2 class="section-title">
+            <svg class="section-icon" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path></svg>
+            Experience and Research
+        </h2>
+
+        <div class="exp-item">
+            <div class="exp-header">
+                <span class="exp-org">IMD / UFRN - HUBBI-IA Project (Hubbi Tecnologia / FUNPEC)</span>
+                <span class="exp-date">Nov 2026 - Present</span>
+            </div>
+            <div class="exp-role">Junior Data Engineer (Research Fellow) | Natal, RN, Brazil</div>
+            <ul class="bullet-list">
+                <li>Collect, clean, and normalize automotive data and parts catalogs from manufacturers and distributors using Python, Pandas, Regex, and SQL (PostgreSQL).</li>
+                <li>Build connectors, ETL pipelines, and validation steps for the partner company's data ingestion workflow, with automated tests in pytest and integration with Apache Airflow.</li>
+                <li>Structure datasets for vehicle self-diagnosis models and compute data quality indicators (completeness, validity, and consistency).</li>
+            </ul>
+        </div>
+
+        <div class="exp-item">
+            <div class="exp-header">
+                <span class="exp-org">SEFAZ-RN - State Department of Revenue (COTIN)</span>
+                <span class="exp-date">Feb 2026 - Present</span>
+            </div>
+            <div class="exp-role">Data Science and AI Intern | Natal, RN, Brazil</div>
+            <ul class="bullet-list">
+                <li>Develop and maintain Python (Flask) and Node.js microservices for the Odin and EFD production agents, using RabbitMQ for asynchronous messaging, Redis for caching, and integration through FastMCP (SSE) and LangGraph.</li>
+                <li>Build classification pipelines for tax support tickets using BERT (PyTorch), Scikit-Learn, and LightGBM, tracking experiments and model versions in MLflow.</li>
+                <li>Automate routines connected to Oracle Database PL/SQL Stored Procedures for ticket triage and routing, with monitoring dashboards in Streamlit and Plotly.</li>
+                <li>Implemented the Talita virtual assistant for the UVT Portal, combining semantic search over tax documents in ChromaDB with a sensitive-data anonymization module for LGPD compliance.</li>
+            </ul>
+        </div>
+
+        <div class="exp-item">
+            <div class="exp-header">
+                <span class="exp-org">BioME / UFRN - Bioinformatics Multidisciplinary Environment</span>
+                <span class="exp-date">Jun 2024 - Aug 2026</span>
+            </div>
+            <div class="exp-role">Undergraduate Research Fellow (PIBIC / PROPESQ) | Natal, RN, Brazil</div>
+            <ul class="bullet-list">
+                <li>Project PIA21320-2023 (Sep 2025 - Aug 2026): transcriptomics (RNA-seq) data analysis and gene network modeling using TreeAndLeaf and Boolean networks, automated with R and Shell scripts (Advisor: Prof. Rodrigo Dalmolin).</li>
+                <li>Project PIT20207-2022 (Jun 2024 - Jan 2025): setup, support, and administration of high-performance Linux servers and computational tools for bioinformatics (Advisor: Prof. Jorge Estefano).</li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2 class="section-title">
+            <svg class="section-icon" viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+            Projects
+        </h2>
+        <div class="projects-grid">
+            <div class="project-card">
+                <div class="project-title">Automotive Data Pipelines and Catalogs (HUBBI-IA)</div>
+                <div class="project-desc">
+                    Extraction, standardization, and validation of auto parts catalogs from manufacturers and distributors, producing structured datasets and data quality indicators.
+                </div>
+                <div class="tech-pills">
+                    <span class="pill">Python</span>
+                    <span class="pill">Pandas</span>
+                    <span class="pill">PostgreSQL</span>
+                    <span class="pill">Regex</span>
+                    <span class="pill">RapidFuzz</span>
+                    <span class="pill">pytest</span>
+                    <span class="pill">Airflow</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-title">Multi-Agent Architecture (Core MAS and FastMCP)</div>
+                <div class="project-desc">
+                    Microservices platform in Python and LangGraph connected to a FastMCP (SSE) server, RabbitMQ messaging, Redis caching, and MLflow experiment tracking.
+                </div>
+                <div class="tech-pills">
+                    <span class="pill">Flask</span>
+                    <span class="pill">LangGraph</span>
+                    <span class="pill">FastMCP</span>
+                    <span class="pill">RabbitMQ</span>
+                    <span class="pill">Redis</span>
+                    <span class="pill">MLflow</span>
+                    <span class="pill">Docker</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-title">EFD Agent (SPED Tax Assistant)</div>
+                <div class="project-desc">
+                    Tax assistant for Brazil's Digital Tax Bookkeeping (EFD/ICMS) built with LangGraph decision graphs and semantic search over regulations in ChromaDB.
+                </div>
+                <div class="tech-pills">
+                    <span class="pill">Python</span>
+                    <span class="pill">LangGraph</span>
+                    <span class="pill">ChromaDB</span>
+                    <span class="pill">RAG</span>
+                    <span class="pill">SPED/EFD</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-title">Talita Agent (UVT Portal)</div>
+                <div class="project-desc">
+                    Virtual assistant for taxpayer support on the UVT Portal, featuring semantic document retrieval in ChromaDB, embeddings, and personal data anonymization (LGPD).
+                </div>
+                <div class="tech-pills">
+                    <span class="pill">Python</span>
+                    <span class="pill">ChromaDB</span>
+                    <span class="pill">FastEmbed</span>
+                    <span class="pill">RAG</span>
+                    <span class="pill">LGPD</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2 class="section-title">
+            <svg class="section-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+            Technical Skills
+        </h2>
+        <div class="skills-box">
+            <div class="skill-line">
+                <span class="skill-cat">Languages</span>
+                <span class="skill-items">Python, SQL, PL/SQL, R, Shell Script (Bash), JavaScript (Node.js)</span>
+            </div>
+            <div class="skill-line">
+                <span class="skill-cat">Data Engineering &amp; ETL</span>
+                <span class="skill-items">Pandas, NumPy, Regex, RapidFuzz, Apache Airflow, Data Quality, Jupyter, Matplotlib, Seaborn</span>
+            </div>
+            <div class="skill-line">
+                <span class="skill-cat">Machine Learning &amp; MLOps</span>
+                <span class="skill-items">PyTorch, Hugging Face (BERT), Scikit-Learn, LightGBM, XGBoost, Sentence-Transformers, Bayesian Optimization, MLflow</span>
+            </div>
+            <div class="skill-line">
+                <span class="skill-cat">NLP &amp; AI Systems</span>
+                <span class="skill-items">LangGraph, FastMCP (SSE), ChromaDB, RAG, Semantic Search, NLTK, LGPD Anonymization</span>
+            </div>
+            <div class="skill-line">
+                <span class="skill-cat">Databases, Queues &amp; APIs</span>
+                <span class="skill-items">PostgreSQL, Oracle Database (PL/SQL), Redis, RabbitMQ (AMQP), SQLite, FastAPI, Flask-RESTX (Swagger), Pydantic, SQLAlchemy, Streamlit, Plotly</span>
+            </div>
+            <div class="skill-line">
+                <span class="skill-cat">DevOps, Testing &amp; Bio</span>
+                <span class="skill-items">Docker, Docker Compose, Kubernetes, Git, GitLab CI/CD, Linux, pytest, Ruff, Selenium, RNA-seq</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" style="margin-bottom: 0;">
+        <h2 class="section-title">
+            <svg class="section-icon" viewBox="0 0 24 24"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c3 3 9 3 12 0v-5"></path></svg>
+            Education
+        </h2>
+        <div class="edu-grid">
+            <div class="edu-card">
+                <div class="edu-title">B.S. in Information Technology</div>
+                <div class="edu-inst">Digital Metropolis Institute, Federal University of RN (IMD/UFRN)</div>
+                <div class="edu-date">Feb 2024 - Present</div>
+            </div>
+            <div class="edu-card">
+                <div class="edu-title">Technical Degree in Information Technology</div>
+                <div class="edu-inst">Federal Institute of Rio Grande do Norte (IFRN)</div>
+                <div class="edu-date">Feb 2017 - Dec 2021 (Integrated High School)</div>
+            </div>
+        </div>
+    </section>
+
+</div>
+
+</body>
+</html>

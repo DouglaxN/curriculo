@@ -3,15 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Douglas Nunes da Silva — Inteligência Artificial, Dados & Bioinformática</title>
-    <meta name="description" content="Portfólio de Douglas Nunes da Silva. Graduando no IMD/UFRN. Desenvolvimento de arquiteturas de IA Generativa, Sistemas RAG, Microsserviços e Bioinformática.">
-    
-    <!-- Open Graph -->
-    <meta property="og:title" content="Douglas Nunes da Silva — IA, Dados & Bioinformática">
-    <meta property="og:description" content="Ecossistema de IA, Agentes, Microsserviços e Pesquisa em Bioinformática.">
+    <title>Douglas Nunes da Silva | Dados, IA e Bioinformática</title>
+    <meta name="description" content="Portfólio de Douglas Nunes da Silva. Graduando no IMD/UFRN, atuando em Engenharia de Dados, Ciência de Dados, Machine Learning, sistemas multiagentes e Bioinformática.">
+
+    <meta property="og:title" content="Douglas Nunes da Silva | Dados, IA e Bioinformática">
+    <meta property="og:description" content="Engenharia de Dados, Machine Learning, sistemas multiagentes e pesquisa em Bioinformática.">
     <meta property="og:type" content="website">
 
-    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -22,45 +20,30 @@
             --font-mono: 'JetBrains Mono', monospace;
             color-scheme: dark;
 
-            /* Tema Dark Definitivo (Obsidian Slate / Cybernetic Glass) */
-            --bg-body: #070b14;
-            --bg-surface: #0e1526;
-            --bg-surface-elevated: #141e34;
-            --bg-surface-subtle: #192540;
+            --bg-body: #0b0b0c;
+            --bg-surface: #131315;
+            --bg-surface-elevated: #1a1a1d;
+            --bg-surface-subtle: #202024;
             --border-subtle: rgba(255, 255, 255, 0.08);
-            --border-hover: rgba(59, 130, 246, 0.5);
+            --border-hover: rgba(255, 255, 255, 0.22);
 
-            --text-main: #f8fafc;
-            --text-muted: #94a3b8;
-            --text-faint: #64748b;
+            --text-main: #f4f4f5;
+            --text-muted: #a1a1aa;
+            --text-faint: #71717a;
 
-            --primary: #3b82f6;
-            --primary-hover: #60a5fa;
-            --primary-glow: rgba(59, 130, 246, 0.28);
-            --primary-subtle: rgba(59, 130, 246, 0.14);
+            --accent: #e4e4e7;
+            --accent-strong: #ffffff;
+            --accent-subtle: rgba(255, 255, 255, 0.07);
 
-            --emerald: #10b981;
-            --emerald-bg: rgba(16, 185, 129, 0.12);
-            --emerald-border: rgba(16, 185, 129, 0.28);
+            --shadow-card: 0 8px 24px rgba(0, 0, 0, 0.38);
+            --shadow-hover: 0 14px 32px rgba(0, 0, 0, 0.55);
+            --nav-bg: rgba(11, 11, 12, 0.86);
 
-            --purple: #a855f7;
-            --purple-bg: rgba(168, 85, 247, 0.12);
-            --purple-border: rgba(168, 85, 247, 0.28);
-
-            --amber: #f59e0b;
-            --amber-bg: rgba(245, 158, 11, 0.12);
-            --amber-border: rgba(245, 158, 11, 0.28);
-
-            --shadow-card: 0 10px 30px -5px rgba(0, 0, 0, 0.55), 0 0 1px 1px rgba(255, 255, 255, 0.05);
-            --shadow-hover: 0 20px 40px -10px rgba(0, 0, 0, 0.75), 0 0 25px rgba(59, 130, 246, 0.22);
-            --nav-bg: rgba(7, 11, 18, 0.85);
-            --glass-card: rgba(14, 21, 38, 0.82);
-
-            --area-bg: rgba(11, 17, 30, 0.6);
-            --arch-bg: #0e1526;
-            --arch-pillar-bg: #141e34;
-            --bento-bg: #0e1526;
-            --card-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+            --area-bg: #101012;
+            --arch-bg: #151518;
+            --arch-pillar-bg: #1a1a1e;
+            --bento-bg: #151518;
+            --card-shadow: 0 4px 18px rgba(0, 0, 0, 0.32);
         }
 
         *, *::before, *::after {
@@ -101,23 +84,23 @@
         .tech-pill,
         .status-badge,
         .role-pill {
-            transition: background-color 0.28s cubic-bezier(0.16, 1, 0.3, 1),
-                        border-color 0.28s cubic-bezier(0.16, 1, 0.3, 1),
-                        color 0.28s cubic-bezier(0.16, 1, 0.3, 1),
-                        box-shadow 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+            transition: background-color 0.22s ease,
+                        border-color 0.22s ease,
+                        color 0.22s ease,
+                        box-shadow 0.22s ease,
+                        transform 0.22s ease;
         }
 
         strong, b {
             color: var(--text-main);
-            font-weight: 700;
+            font-weight: 600;
         }
 
         ::selection {
-            background: var(--primary);
-            color: #ffffff;
+            background: #e4e4e7;
+            color: #0b0b0c;
         }
 
-        /* Scrollbar Personalizada */
         ::-webkit-scrollbar {
             width: 8px;
         }
@@ -125,58 +108,19 @@
             background: var(--bg-body);
         }
         ::-webkit-scrollbar-thumb {
-            background: var(--border-subtle);
+            background: #27272a;
             border-radius: 4px;
         }
         ::-webkit-scrollbar-thumb:hover {
-            background: var(--text-faint);
+            background: #3f3f46;
         }
 
-        /* Ambient Background Mesh */
-        .ambient-glow {
-            position: fixed;
-            top: 0;
-            left: 50%;
-            transform: translateX(-50%);
-            width: 100vw;
-            height: 100vh;
-            pointer-events: none;
-            z-index: -1;
-            overflow: hidden;
-        }
-
-        .glow-sphere {
-            position: absolute;
-            border-radius: 50%;
-            filter: blur(120px);
-            opacity: 0.55;
-            transition: opacity 0.3s ease;
-        }
-
-        .glow-1 {
-            top: -150px;
-            left: 20%;
-            width: 550px;
-            height: 550px;
-            background: radial-gradient(circle, var(--primary-glow) 0%, transparent 70%);
-        }
-
-        .glow-2 {
-            top: 400px;
-            right: 15%;
-            width: 480px;
-            height: 480px;
-            background: radial-gradient(circle, rgba(124, 58, 237, 0.12) 0%, transparent 70%);
-        }
-
-        /* Layout Container */
         .container {
             max-width: 1080px;
             margin: 0 auto;
             padding: 0 28px;
         }
 
-        /* FLOATING ISLAND NAVBAR */
         .nav-wrapper {
             position: sticky;
             top: 18px;
@@ -192,13 +136,12 @@
             justify-content: space-between;
             gap: 20px;
             background: var(--nav-bg);
-            backdrop-filter: blur(20px);
-            -webkit-backdrop-filter: blur(20px);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
             border: 1px solid var(--border-subtle);
             border-radius: 9999px;
             padding: 7px 12px 7px 20px;
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
-            transition: all 0.3s ease;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.28);
             max-width: 980px;
             width: 100%;
         }
@@ -209,8 +152,8 @@
             gap: 10px;
             text-decoration: none;
             color: var(--text-main);
-            font-weight: 800;
-            font-size: 0.95rem;
+            font-weight: 700;
+            font-size: 0.94rem;
             letter-spacing: -0.02em;
         }
 
@@ -218,12 +161,12 @@
             width: 26px;
             height: 26px;
             border-radius: 50%;
-            background: linear-gradient(135deg, var(--primary), #6366f1);
+            background: #f4f4f5;
+            color: #0b0b0c;
             display: flex;
             align-items: center;
             justify-content: center;
-            color: #fff;
-            font-size: 0.72rem;
+            font-size: 0.74rem;
             font-weight: 800;
         }
 
@@ -237,11 +180,10 @@
         .nav-link {
             text-decoration: none;
             color: var(--text-muted);
-            font-size: 0.85rem;
+            font-size: 0.84rem;
             font-weight: 600;
             padding: 6px 14px;
             border-radius: 9999px;
-            transition: all 0.2s ease;
         }
 
         .nav-link:hover {
@@ -252,37 +194,33 @@
         .nav-actions {
             display: flex;
             align-items: center;
-            gap: 8px;
+            gap: 6px;
         }
 
-        /* Buttons */
         .btn {
             display: inline-flex;
             align-items: center;
             justify-content: center;
             gap: 8px;
             font-family: var(--font-sans);
-            font-size: 0.86rem;
+            font-size: 0.85rem;
             font-weight: 600;
             text-decoration: none;
             cursor: pointer;
             border-radius: 10px;
             padding: 9px 18px;
-            transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
             border: 1px solid transparent;
             line-height: 1.2;
         }
 
         .btn-primary {
-            background: var(--primary);
-            color: #ffffff;
-            box-shadow: 0 4px 14px var(--primary-glow);
+            background: #f4f4f5;
+            color: #0b0b0c;
         }
 
         .btn-primary:hover {
-            background: var(--primary-hover);
-            transform: translateY(-2px);
-            box-shadow: 0 8px 22px var(--primary-glow);
+            background: #ffffff;
+            transform: translateY(-1px);
         }
 
         .btn-secondary {
@@ -294,16 +232,15 @@
         .btn-secondary:hover {
             border-color: var(--border-hover);
             background: var(--bg-surface-elevated);
-            transform: translateY(-2px);
+            transform: translateY(-1px);
         }
 
         .btn-pill {
             border-radius: 9999px;
-            padding: 7px 16px;
-            font-size: 0.82rem;
+            padding: 7px 14px;
+            font-size: 0.8rem;
         }
 
-        /* HERO SECTION */
         .hero {
             position: relative;
             padding: 70px 0 45px;
@@ -318,8 +255,7 @@
             height: calc(100% + 40px);
             pointer-events: none;
             z-index: 0;
-            opacity: 0.65;
-            transition: opacity 0.3s ease;
+            opacity: 0.45;
         }
 
         .hero-content {
@@ -331,7 +267,7 @@
             display: flex;
             align-items: center;
             gap: 12px;
-            margin-bottom: 24px;
+            margin-bottom: 22px;
             flex-wrap: wrap;
         }
 
@@ -341,36 +277,19 @@
             gap: 8px;
             padding: 5px 14px;
             border-radius: 9999px;
-            background: var(--emerald-bg);
-            border: 1px solid var(--emerald-border);
-            color: var(--emerald);
+            background: var(--bg-surface);
+            border: 1px solid var(--border-subtle);
+            color: var(--text-muted);
             font-size: 0.78rem;
-            font-weight: 700;
-            letter-spacing: 0.02em;
+            font-weight: 600;
         }
 
         .status-dot {
-            width: 7px;
-            height: 7px;
+            width: 6px;
+            height: 6px;
             border-radius: 50%;
-            background: currentColor;
-            position: relative;
-        }
-
-        .status-dot::after {
-            content: '';
-            position: absolute;
-            inset: -3px;
-            border-radius: 50%;
-            background: inherit;
-            opacity: 0.45;
-            animation: ping 2s cubic-bezier(0, 0, 0.2, 1) infinite;
-        }
-
-        @keyframes ping {
-            0% { transform: scale(1); opacity: 0.6; }
-            70% { transform: scale(2.4); opacity: 0; }
-            100% { transform: scale(2.4); opacity: 0; }
+            background: #d4d4d8;
+            display: inline-block;
         }
 
         .location-tag {
@@ -383,7 +302,7 @@
         }
 
         .hero-title {
-            font-size: 3.4rem;
+            font-size: 3.35rem;
             font-weight: 800;
             line-height: 1.1;
             letter-spacing: -0.035em;
@@ -391,14 +310,13 @@
             margin-bottom: 14px;
         }
 
-        .hero-title .gradient-text {
-            background: linear-gradient(135deg, var(--text-main) 30%, var(--primary));
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
+        .hero-title .muted-surname {
+            color: var(--text-muted);
+            font-weight: 700;
         }
 
         .hero-role {
-            font-size: 1.25rem;
+            font-size: 1.18rem;
             font-weight: 600;
             color: var(--text-muted);
             margin-bottom: 22px;
@@ -408,28 +326,27 @@
             flex-wrap: wrap;
         }
 
-        .hero-role .highlight {
-            color: var(--primary);
-            font-weight: 700;
+        .role-sep {
+            color: #3f3f46;
         }
 
         .role-pill {
-            background: var(--primary-subtle);
-            color: var(--primary);
-            border: 1px solid var(--border-hover);
+            background: var(--bg-surface-elevated);
+            color: var(--text-main);
+            border: 1px solid var(--border-subtle);
             padding: 3px 10px;
             border-radius: 6px;
-            font-size: 0.8rem;
-            font-weight: 700;
+            font-size: 0.78rem;
+            font-weight: 600;
             font-family: var(--font-mono);
         }
 
         .hero-description {
-            font-size: 1.08rem;
+            font-size: 1.04rem;
             color: var(--text-muted);
             max-width: 720px;
             line-height: 1.7;
-            margin-bottom: 32px;
+            margin-bottom: 30px;
         }
 
         .hero-cta-bar {
@@ -437,7 +354,7 @@
             align-items: center;
             gap: 12px;
             flex-wrap: wrap;
-            margin-bottom: 38px;
+            margin-bottom: 34px;
         }
 
         .social-strip {
@@ -457,16 +374,15 @@
             border: 1px solid var(--border-subtle);
             color: var(--text-muted);
             text-decoration: none;
-            font-size: 0.83rem;
+            font-size: 0.82rem;
             font-weight: 600;
-            transition: all 0.2s ease;
         }
 
         .social-chip:hover {
-            color: var(--primary);
+            color: var(--text-main);
             border-color: var(--border-hover);
-            transform: translateY(-2px);
-            box-shadow: var(--shadow-card);
+            background: var(--bg-surface-elevated);
+            transform: translateY(-1px);
         }
 
         .social-chip svg {
@@ -475,9 +391,8 @@
             stroke-width: 2;
         }
 
-        /* SECTION HEADERS */
         .section-header {
-            margin-bottom: 32px;
+            margin-bottom: 30px;
             display: flex;
             justify-content: space-between;
             align-items: flex-end;
@@ -487,11 +402,11 @@
 
         .section-eyebrow {
             font-family: var(--font-mono);
-            font-size: 0.74rem;
-            font-weight: 700;
+            font-size: 0.72rem;
+            font-weight: 600;
             text-transform: uppercase;
             letter-spacing: 0.12em;
-            color: var(--primary);
+            color: var(--text-faint);
             margin-bottom: 6px;
             display: flex;
             align-items: center;
@@ -501,33 +416,30 @@
         .section-eyebrow::before {
             content: '';
             width: 14px;
-            height: 2px;
-            background: var(--primary);
+            height: 1.5px;
+            background: #52525b;
             border-radius: 2px;
         }
 
         .section-title {
-            font-size: 1.85rem;
+            font-size: 1.8rem;
             font-weight: 800;
             letter-spacing: -0.025em;
             color: var(--text-main);
         }
 
         .section-subtitle {
-            font-size: 0.95rem;
+            font-size: 0.94rem;
             color: var(--text-faint);
             margin-top: 4px;
         }
 
-        /* =======================================================
-           ARCHITECTURE SHOWCASE: SISTEMA AGENTES IA (UI/UX MASTERPIECE)
-           ======================================================= */
         .arch-masterpiece {
             background: var(--arch-bg);
             border: 1px solid var(--border-subtle);
-            border-radius: 20px;
-            padding: 32px;
-            margin-bottom: 36px;
+            border-radius: 18px;
+            padding: 30px;
+            margin-bottom: 24px;
             box-shadow: var(--card-shadow);
             position: relative;
             overflow: hidden;
@@ -538,48 +450,40 @@
             box-shadow: var(--shadow-hover);
         }
 
-        .arch-masterpiece::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 0;
-            right: 0;
-            height: 3px;
-            background: linear-gradient(90deg, var(--primary), #8b5cf6, var(--emerald));
-        }
-
         .arch-header {
             display: flex;
             justify-content: space-between;
             align-items: flex-start;
-            margin-bottom: 24px;
+            margin-bottom: 22px;
             flex-wrap: wrap;
             gap: 16px;
         }
 
         .arch-title-group h3 {
-            font-size: 1.4rem;
-            font-weight: 800;
+            font-size: 1.32rem;
+            font-weight: 700;
             color: var(--text-main);
             letter-spacing: -0.02em;
             display: flex;
             align-items: center;
             gap: 10px;
+            margin-top: 8px;
         }
 
         .arch-title-group p {
             color: var(--text-muted);
-            font-size: 0.92rem;
-            margin-top: 4px;
-            max-width: 650px;
+            font-size: 0.9rem;
+            margin-top: 6px;
+            max-width: 700px;
         }
 
         .pill-featured {
-            background: var(--primary-subtle);
-            color: var(--primary);
-            border: 1px solid var(--border-hover);
-            font-size: 0.72rem;
-            font-weight: 800;
+            background: var(--accent-subtle);
+            color: var(--text-muted);
+            border: 1px solid var(--border-subtle);
+            font-family: var(--font-mono);
+            font-size: 0.7rem;
+            font-weight: 600;
             text-transform: uppercase;
             letter-spacing: 0.06em;
             padding: 4px 10px;
@@ -589,61 +493,59 @@
             gap: 5px;
         }
 
-        /* Architecture Pillars */
         .arch-pillars-grid {
             display: grid;
             grid-template-columns: repeat(4, 1fr);
-            gap: 16px;
-            margin: 24px 0 20px;
+            gap: 14px;
+            margin: 22px 0 18px;
         }
 
         .arch-pillar-card {
             background: var(--arch-pillar-bg);
             border: 1px solid var(--border-subtle);
-            border-radius: 14px;
-            padding: 20px;
+            border-radius: 12px;
+            padding: 18px;
             display: flex;
             flex-direction: column;
-            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
         }
 
         .arch-pillar-card:hover {
-            border-color: var(--primary);
+            border-color: var(--border-hover);
             transform: translateY(-2px);
-            box-shadow: var(--shadow-card);
         }
 
         .pillar-icon {
-            width: 36px;
-            height: 36px;
-            border-radius: 10px;
-            background: var(--primary-subtle);
-            color: var(--primary);
+            width: 34px;
+            height: 34px;
+            border-radius: 8px;
+            background: var(--accent-subtle);
+            color: var(--text-main);
+            border: 1px solid var(--border-subtle);
             display: flex;
             align-items: center;
             justify-content: center;
-            margin-bottom: 14px;
+            margin-bottom: 12px;
         }
 
         .pillar-title {
-            font-size: 0.95rem;
-            font-weight: 800;
+            font-size: 0.92rem;
+            font-weight: 700;
             color: var(--text-main);
             margin-bottom: 3px;
         }
 
         .pillar-tech {
             font-family: var(--font-mono);
-            font-size: 0.72rem;
-            font-weight: 700;
-            color: var(--primary);
+            font-size: 0.71rem;
+            font-weight: 600;
+            color: var(--text-faint);
             margin-bottom: 8px;
         }
 
         .pillar-desc {
             font-size: 0.8rem;
             color: var(--text-muted);
-            line-height: 1.45;
+            line-height: 1.48;
         }
 
         .arch-footer-tags {
@@ -652,8 +554,8 @@
             justify-content: space-between;
             flex-wrap: wrap;
             gap: 12px;
-            margin-top: 18px;
-            padding-top: 16px;
+            margin-top: 16px;
+            padding-top: 14px;
             border-top: 1px solid var(--border-subtle);
         }
 
@@ -665,24 +567,21 @@
 
         .tech-pill {
             font-family: var(--font-mono);
-            font-size: 0.72rem;
-            font-weight: 600;
+            font-size: 0.71rem;
+            font-weight: 500;
             background: var(--bg-surface-subtle);
             border: 1px solid var(--border-subtle);
-            color: var(--text-main);
+            color: var(--text-muted);
             padding: 2px 9px;
             border-radius: 5px;
         }
 
-        /* =======================================================
-           CAMPOS POR ÁREA DE ATUAÇÃO
-           ======================================================= */
         .area-filter-nav {
             display: flex;
             align-items: center;
             gap: 10px;
             flex-wrap: wrap;
-            margin-bottom: 32px;
+            margin-bottom: 28px;
         }
 
         .area-filter-btn {
@@ -691,11 +590,10 @@
             color: var(--text-muted);
             font-family: var(--font-sans);
             font-size: 0.84rem;
-            font-weight: 700;
+            font-weight: 600;
             padding: 8px 18px;
             border-radius: 9999px;
             cursor: pointer;
-            transition: all 0.2s ease;
             display: inline-flex;
             align-items: center;
             gap: 8px;
@@ -704,23 +602,19 @@
         .area-filter-btn:hover {
             color: var(--text-main);
             border-color: var(--border-hover);
-            transform: translateY(-1px);
         }
 
         .area-filter-btn.active {
-            background: var(--primary);
-            color: #ffffff;
-            border-color: var(--primary);
-            box-shadow: 0 4px 14px var(--primary-glow);
+            background: #f4f4f5;
+            color: #0b0b0c;
+            border-color: #f4f4f5;
         }
 
         .area-field {
             background: var(--area-bg);
-            backdrop-filter: blur(16px);
-            -webkit-backdrop-filter: blur(16px);
             border: 1px solid var(--border-subtle);
-            border-radius: 22px;
-            padding: 34px;
+            border-radius: 20px;
+            padding: 32px;
             margin-bottom: 44px;
             box-shadow: var(--shadow-card);
             position: relative;
@@ -729,43 +623,21 @@
 
         .area-field:hover {
             border-color: var(--border-hover);
-            box-shadow: var(--shadow-hover);
-        }
-
-        .area-field::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 0;
-            right: 0;
-            height: 3px;
-        }
-
-        .area-field-ia::before {
-            background: linear-gradient(90deg, var(--primary), var(--purple));
-        }
-
-        .area-field-bio::before {
-            background: linear-gradient(90deg, var(--emerald), #06b6d4);
-        }
-
-        .area-field-dev::before {
-            background: linear-gradient(90deg, var(--amber), var(--primary));
         }
 
         .area-field-header {
             display: flex;
             justify-content: space-between;
             align-items: flex-start;
-            margin-bottom: 28px;
+            margin-bottom: 26px;
             flex-wrap: wrap;
             gap: 16px;
         }
 
         .area-badge {
             font-family: var(--font-mono);
-            font-size: 0.72rem;
-            font-weight: 800;
+            font-size: 0.71rem;
+            font-weight: 600;
             text-transform: uppercase;
             letter-spacing: 0.08em;
             display: inline-flex;
@@ -774,56 +646,35 @@
             padding: 4px 12px;
             border-radius: 9999px;
             margin-bottom: 8px;
-        }
-
-        .area-badge-ia {
-            background: var(--primary-subtle);
-            color: var(--primary);
-            border: 1px solid var(--border-hover);
-        }
-
-        .area-badge-bio {
-            background: var(--emerald-bg);
-            color: var(--emerald);
-            border: 1px solid var(--emerald-border);
-        }
-
-        .area-badge-dev {
-            background: rgba(245, 158, 11, 0.12);
-            color: var(--amber);
-            border: 1px solid rgba(245, 158, 11, 0.28);
+            background: var(--bg-surface-elevated);
+            color: var(--text-muted);
+            border: 1px solid var(--border-subtle);
         }
 
         .area-title {
-            font-size: 1.5rem;
+            font-size: 1.45rem;
             font-weight: 800;
             color: var(--text-main);
             letter-spacing: -0.025em;
-            display: flex;
-            align-items: center;
-            gap: 10px;
         }
 
         .area-subtitle {
-            font-size: 0.92rem;
+            font-size: 0.91rem;
             color: var(--text-muted);
             margin-top: 6px;
-            max-width: 720px;
-            line-height: 1.5;
+            max-width: 740px;
+            line-height: 1.55;
         }
 
         .area-count-pill {
             font-family: var(--font-mono);
-            font-size: 0.74rem;
-            font-weight: 700;
+            font-size: 0.73rem;
+            font-weight: 600;
             color: var(--text-faint);
             background: var(--bg-surface-elevated);
             border: 1px solid var(--border-subtle);
             padding: 6px 14px;
             border-radius: 9999px;
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
             white-space: nowrap;
         }
 
@@ -831,28 +682,20 @@
             display: grid;
             grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
             gap: 16px;
-            margin-top: 24px;
+            margin-top: 20px;
         }
 
         .sub-grid-2col {
             display: grid;
             grid-template-columns: 1fr 1fr;
-            gap: 18px;
-        }
-
-        /* BENTO GRID BASE */
-        .bento-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
             gap: 16px;
-            margin-bottom: 60px;
         }
 
         .bento-card {
             background: var(--bento-bg);
             border: 1px solid var(--border-subtle);
-            border-radius: 16px;
-            padding: 22px;
+            border-radius: 14px;
+            padding: 20px;
             display: flex;
             flex-direction: column;
             justify-content: space-between;
@@ -862,63 +705,40 @@
 
         .bento-card:hover {
             border-color: var(--border-hover);
-            transform: translateY(-4px);
+            transform: translateY(-2px);
             box-shadow: var(--shadow-hover);
         }
 
         .card-category {
             font-family: var(--font-mono);
             font-size: 0.68rem;
-            font-weight: 700;
+            font-weight: 600;
             text-transform: uppercase;
-            letter-spacing: 0.08em;
+            letter-spacing: 0.06em;
             color: var(--text-faint);
             margin-bottom: 8px;
             display: flex;
             align-items: center;
             justify-content: space-between;
+            gap: 8px;
         }
 
-        .status-badge-prod {
-            display: inline-flex;
-            align-items: center;
-            gap: 5px;
-            padding: 2.5px 8px;
+        .card-tag {
+            font-family: var(--font-mono);
+            font-size: 0.65rem;
+            font-weight: 600;
+            padding: 2px 8px;
             border-radius: 9999px;
-            font-size: 0.64rem;
-            font-weight: 700;
-            background: rgba(16, 185, 129, 0.12);
-            color: #10b981;
-            border: 1px solid rgba(16, 185, 129, 0.35);
+            background: var(--bg-surface-subtle);
+            color: var(--text-muted);
+            border: 1px solid var(--border-subtle);
             text-transform: none;
             letter-spacing: normal;
-        }
-
-        .status-badge-homolog {
-            display: inline-flex;
-            align-items: center;
-            gap: 5px;
-            padding: 2.5px 8px;
-            border-radius: 9999px;
-            font-size: 0.64rem;
-            font-weight: 700;
-            background: rgba(245, 158, 11, 0.12);
-            color: #f59e0b;
-            border: 1px solid rgba(245, 158, 11, 0.35);
-            text-transform: none;
-            letter-spacing: normal;
-        }
-
-        .status-dot {
-            width: 5px;
-            height: 5px;
-            border-radius: 50%;
-            background: currentColor;
-            display: inline-block;
+            white-space: nowrap;
         }
 
         .bento-card-title {
-            font-size: 1.12rem;
+            font-size: 1.06rem;
             font-weight: 700;
             color: var(--text-main);
             margin-bottom: 6px;
@@ -926,7 +746,7 @@
         }
 
         .bento-card-desc {
-            font-size: 0.86rem;
+            font-size: 0.85rem;
             color: var(--text-muted);
             line-height: 1.55;
             margin-bottom: 16px;
@@ -934,18 +754,10 @@
 
         .bento-card-footer {
             margin-top: auto;
-            padding-top: 14px;
+            padding-top: 12px;
             border-top: 1px solid var(--border-subtle);
         }
 
-        /* Card BioME com Destaque Científico */
-        .bento-card-bio {
-            grid-column: span 2;
-            background: linear-gradient(135deg, var(--bento-bg), var(--arch-bg));
-            border-left: 3px solid var(--emerald);
-        }
-
-        /* TIMELINE EXPERIÊNCIA */
         .timeline-section {
             margin-bottom: 60px;
         }
@@ -960,13 +772,13 @@
             left: 7px;
             top: 10px;
             bottom: 10px;
-            width: 2px;
-            background: linear-gradient(180deg, var(--primary) 0%, var(--border-subtle) 100%);
+            width: 1.5px;
+            background: #27272a;
         }
 
         .timeline-entry {
             position: relative;
-            margin-bottom: 28px;
+            margin-bottom: 22px;
         }
 
         .timeline-entry:last-child {
@@ -975,13 +787,13 @@
 
         .timeline-marker {
             position: absolute;
-            left: -28px;
-            top: 6px;
-            width: 16px;
-            height: 16px;
+            left: -27px;
+            top: 7px;
+            width: 14px;
+            height: 14px;
             border-radius: 50%;
             background: var(--bg-body);
-            border: 3px solid var(--primary);
+            border: 2.5px solid #d4d4d8;
             box-shadow: 0 0 0 3px var(--bg-body);
         }
 
@@ -995,7 +807,6 @@
 
         .timeline-box:hover {
             border-color: var(--border-hover);
-            box-shadow: var(--shadow-card);
         }
 
         .entry-top {
@@ -1004,24 +815,24 @@
             align-items: baseline;
             flex-wrap: wrap;
             gap: 8px;
-            margin-bottom: 4px;
+            margin-bottom: 3px;
         }
 
         .entry-org {
-            font-size: 1.05rem;
-            font-weight: 800;
+            font-size: 1.02rem;
+            font-weight: 700;
             color: var(--text-main);
         }
 
         .entry-date {
             font-family: var(--font-mono);
-            font-size: 0.8rem;
+            font-size: 0.78rem;
             font-weight: 600;
-            color: var(--primary);
+            color: var(--text-faint);
         }
 
         .entry-role {
-            font-size: 0.9rem;
+            font-size: 0.88rem;
             font-weight: 600;
             color: var(--text-muted);
             margin-bottom: 12px;
@@ -1033,24 +844,25 @@
 
         .entry-list li {
             position: relative;
-            padding-left: 16px;
+            padding-left: 15px;
             margin-bottom: 6px;
-            font-size: 0.88rem;
+            font-size: 0.87rem;
             color: var(--text-muted);
-            line-height: 1.5;
+            line-height: 1.52;
+        }
+
+        .entry-list li:last-child {
+            margin-bottom: 0;
         }
 
         .entry-list li::before {
-            content: '›';
+            content: '-';
             position: absolute;
             left: 2px;
-            color: var(--primary);
-            font-weight: bold;
-            font-size: 1.1rem;
-            line-height: 1;
+            color: var(--text-faint);
+            font-weight: 700;
         }
 
-        /* HABILIDADES / TECH RADAR */
         .skills-section {
             margin-bottom: 60px;
         }
@@ -1072,24 +884,23 @@
         .skill-box-modern:hover {
             border-color: var(--border-hover);
             transform: translateY(-2px);
-            box-shadow: var(--shadow-hover);
         }
 
         .skill-cat-header {
             display: flex;
             align-items: center;
             gap: 8px;
-            font-size: 0.92rem;
+            font-size: 0.91rem;
             font-weight: 700;
             color: var(--text-main);
             margin-bottom: 12px;
         }
 
         .skill-cat-header svg {
-            width: 16px;
-            height: 16px;
-            stroke: var(--primary);
-            stroke-width: 2.2;
+            width: 15px;
+            height: 15px;
+            stroke: var(--text-muted);
+            stroke-width: 2;
         }
 
         .chips-container {
@@ -1102,19 +913,18 @@
             background: var(--bg-surface-subtle);
             border: 1px solid var(--border-subtle);
             color: var(--text-muted);
-            font-size: 0.8rem;
-            font-weight: 600;
+            font-size: 0.79rem;
+            font-weight: 500;
             padding: 4px 10px;
             border-radius: 6px;
         }
 
         .chip:hover {
-            border-color: var(--primary);
-            color: var(--primary);
-            background: var(--primary-subtle);
+            border-color: var(--border-hover);
+            color: var(--text-main);
+            background: #27272a;
         }
 
-        /* FORMAÇÃO */
         .edu-section {
             margin-bottom: 60px;
         }
@@ -1136,61 +946,58 @@
         .edu-card-modern:hover {
             border-color: var(--border-hover);
             transform: translateY(-2px);
-            box-shadow: var(--shadow-hover);
         }
 
         .edu-card-title {
-            font-size: 1rem;
-            font-weight: 800;
+            font-size: 0.98rem;
+            font-weight: 700;
             color: var(--text-main);
             margin-bottom: 4px;
         }
 
         .edu-card-inst {
-            font-size: 0.88rem;
+            font-size: 0.87rem;
             font-weight: 600;
-            color: var(--primary);
+            color: var(--text-muted);
             margin-bottom: 6px;
         }
 
         .edu-card-date {
             font-family: var(--font-mono);
-            font-size: 0.8rem;
+            font-size: 0.78rem;
             color: var(--text-faint);
         }
 
-        /* CTA CARD */
         .cta-card-modern {
-            background: linear-gradient(135deg, var(--bg-surface), var(--bg-surface-subtle));
+            background: var(--bg-surface);
             border: 1px solid var(--border-subtle);
-            border-radius: 20px;
-            padding: 44px 32px;
+            border-radius: 18px;
+            padding: 40px 32px;
             text-align: center;
-            margin-bottom: 60px;
+            margin-bottom: 56px;
             box-shadow: var(--shadow-card);
         }
 
         .cta-heading {
-            font-size: 1.8rem;
+            font-size: 1.65rem;
             font-weight: 800;
             letter-spacing: -0.02em;
-            margin-bottom: 12px;
+            margin-bottom: 10px;
             color: var(--text-main);
         }
 
         .cta-paragraph {
             color: var(--text-muted);
-            font-size: 0.98rem;
-            max-width: 580px;
-            margin: 0 auto 28px;
+            font-size: 0.95rem;
+            max-width: 560px;
+            margin: 0 auto 24px;
         }
 
-        /* FOOTER */
         .footer-modern {
             border-top: 1px solid var(--border-subtle);
-            padding: 34px 0;
+            padding: 32px 0;
             text-align: center;
-            font-size: 0.85rem;
+            font-size: 0.84rem;
             color: var(--text-faint);
         }
 
@@ -1198,14 +1005,12 @@
             color: var(--text-muted);
             text-decoration: none;
             font-weight: 600;
-            transition: color 0.2s;
         }
 
         .footer-modern a:hover {
-            color: var(--primary);
+            color: var(--text-main);
         }
 
-        /* TOAST */
         .toast-bubble {
             position: fixed;
             bottom: 24px;
@@ -1214,13 +1019,13 @@
             color: var(--bg-body);
             padding: 10px 18px;
             border-radius: 9999px;
-            font-size: 0.85rem;
+            font-size: 0.84rem;
             font-weight: 700;
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
             opacity: 0;
             transform: translateY(12px) scale(0.95);
             pointer-events: none;
-            transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+            transition: all 0.25s ease;
             z-index: 9999;
         }
 
@@ -1229,19 +1034,16 @@
             transform: translateY(0) scale(1);
         }
 
-        /* RESPONSIVE */
         @media (max-width: 1024px) {
             .arch-pillars-grid { grid-template-columns: repeat(2, 1fr); }
             .sub-grid-2col { grid-template-columns: 1fr; }
         }
 
         @media (max-width: 860px) {
-            .hero-title { font-size: 2.6rem; }
+            .hero-title { font-size: 2.5rem; }
             .area-field { padding: 22px; }
             .sub-bento-grid { grid-template-columns: 1fr; }
             .sub-grid-2col { grid-template-columns: 1fr; }
-            .bento-grid { grid-template-columns: 1fr; }
-            .bento-card-bio { grid-column: span 1; }
             .arch-pillars-grid { grid-template-columns: 1fr; }
             .skills-grid-modern { grid-template-columns: 1fr; }
             .edu-deck { grid-template-columns: 1fr; }
@@ -1252,13 +1054,6 @@
 </head>
 <body>
 
-    <!-- Ambient Mesh Lighting -->
-    <div class="ambient-glow">
-        <div class="glow-sphere glow-1"></div>
-        <div class="glow-sphere glow-2"></div>
-    </div>
-
-    <!-- FLOATING ISLAND NAVBAR -->
     <div class="nav-wrapper">
         <nav class="navbar">
             <a href="#" class="nav-brand">
@@ -1275,8 +1070,11 @@
 
             <div class="nav-actions">
                 <a href="curriculo_douglas_nunes.html" target="_blank" class="btn btn-secondary btn-pill">
-                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
-                    Versão Impressa (A4)
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
+                    CV (PT)
+                </a>
+                <a href="curriculo_douglas_nunes_en.html" target="_blank" class="btn btn-secondary btn-pill">
+                    CV (EN)
                 </a>
             </div>
         </nav>
@@ -1284,204 +1082,256 @@
 
     <main class="container">
 
-        <!-- HERO SECTION -->
         <section class="hero" id="sobre">
-            <!-- Animated Graph Canvas Background -->
             <canvas id="heroGraphCanvas" class="hero-graph-canvas"></canvas>
 
             <div class="hero-content">
                 <div class="hero-status-row">
                     <div class="status-badge">
                         <span class="status-dot"></span>
-                        <span>Atuando em IA Generativa na SEFAZ-RN & Pesquisa no BioME</span>
+                        <span>Engenharia de Dados no HUBBI-IA (IMD/UFRN) e Ciência de Dados na SEFAZ-RN</span>
                     </div>
                     <div class="location-tag">
                         <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-                        Natal/RN &middot; Brasil
+                        Natal/RN, Brasil
                     </div>
                 </div>
 
-            <h1 class="hero-title">
-                Douglas <span class="gradient-text">Nunes da Silva</span>
-            </h1>
+                <h1 class="hero-title">
+                    Douglas <span class="muted-surname">Nunes da Silva</span>
+                </h1>
 
-            <div class="hero-role">
-                <span>Inteligência Artificial</span>
-                <span style="opacity: 0.3">&middot;</span>
-                <span>Ciência de Dados</span>
-                <span style="opacity: 0.3">&middot;</span>
-                <span>Bioinformática</span>
-                <span class="role-pill">BTI — IMD / UFRN</span>
-            </div>
+                <div class="hero-role">
+                    <span>Engenharia de Dados</span>
+                    <span class="role-sep">/</span>
+                    <span>Ciência de Dados e IA</span>
+                    <span class="role-sep">/</span>
+                    <span>Bioinformática</span>
+                    <span class="role-pill">BTI | IMD / UFRN</span>
+                </div>
 
-            <p class="hero-description">
-                Desenvolvedor e pesquisador com foco prático em <strong>IA Generativa, arquiteturas multiagentes (LangGraph) e sistemas RAG</strong> para busca semântica em bases de conhecimento. Em <strong>Bioinformática</strong>, conduzo pesquisas com análise de expressão gênica (<strong>RNA-seq</strong>) e modelagem de redes em <strong>R</strong>.
-            </p>
+                <p class="hero-description">
+                    Graduando em Tecnologia da Informação no IMD/UFRN e técnico em TI pelo IFRN. Trabalho com pipelines ETL, qualidade de dados, machine learning, MLOps e microsserviços em Python no projeto HUBBI-IA e na SEFAZ-RN. Também participei de iniciação científica no BioME/UFRN analisando dados de expressão gênica (RNA-seq) em R e ambiente Linux.
+                </p>
 
-            <div class="hero-cta-bar">
-                <a href="#atuacao" class="btn btn-primary">
-                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
-                    Ver Áreas de Atuação
-                </a>
-                <button class="btn btn-secondary" onclick="copyContactEmail('douglas.nunes.132@ufrn.edu.br')">
-                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
-                    Copiar E-mail
-                </button>
-            </div>
+                <div class="hero-cta-bar">
+                    <a href="#atuacao" class="btn btn-primary">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+                        Ver Áreas de Atuação
+                    </a>
+                    <button class="btn btn-secondary" onclick="copyContactEmail('douglas.nunes.132@ufrn.edu.br')">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+                        Copiar E-mail
+                    </button>
+                </div>
 
-            <!-- Social Chips -->
-            <div class="social-strip">
-                <a href="https://github.com/DouglaxN" target="_blank" rel="noopener noreferrer" class="social-chip">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
-                    GitHub
-                </a>
-                <a href="https://www.linkedin.com/in/douglas-nunes-da-silva-78a95319b/" target="_blank" rel="noopener noreferrer" class="social-chip">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
-                    LinkedIn
-                </a>
-                <a href="http://lattes.cnpq.br/8276138975780850" target="_blank" rel="noopener noreferrer" class="social-chip">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
-                    Currículo Lattes
-                </a>
-            </div>
+                <div class="social-strip">
+                    <a href="https://github.com/DouglaxN" target="_blank" rel="noopener noreferrer" class="social-chip">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                        GitHub
+                    </a>
+                    <a href="https://www.linkedin.com/in/douglas-nunes-da-silva-78a95319b/" target="_blank" rel="noopener noreferrer" class="social-chip">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                        LinkedIn
+                    </a>
+                    <a href="http://lattes.cnpq.br/8276138975780850" target="_blank" rel="noopener noreferrer" class="social-chip">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+                        Currículo Lattes
+                    </a>
+                </div>
             </div>
         </section>
 
-        <!-- =======================================================
-             ÁREAS DE ATUAÇÃO (CAMPOS DEDICADOS POR ESPECIALIDADE)
-             ======================================================= -->
         <section id="atuacao" style="padding-top: 30px;">
-            <!-- Anchor aliases for existing links -->
             <div id="arquitetura" style="position: relative; top: -80px; visibility: hidden;"></div>
             <div id="projetos" style="position: relative; top: -80px; visibility: hidden;"></div>
 
             <div class="section-header">
                 <div>
-                    <span class="section-eyebrow">Campos de Especialidade</span>
-                    <h2 class="section-title">Áreas de Atuação & Soluções</h2>
-                    <p class="section-subtitle">Pesquisa e desenvolvimento divididos por domínios de especialidade técnica</p>
+                    <span class="section-eyebrow">Frentes Técnicas</span>
+                    <h2 class="section-title">Áreas de Atuação e Projetos</h2>
+                    <p class="section-subtitle">Trabalhos em engenharia de dados, IA aplicada, bioinformática e sistemas web</p>
                 </div>
             </div>
 
-            <!-- FILTRO INTERATIVO POR ÁREA -->
             <div class="area-filter-nav">
-                <button class="area-filter-btn active" data-target="campo-ia">
-                    <span>Inteligência Artificial & Agentes</span>
+                <button class="area-filter-btn active" data-target="campo-dados-ia">
+                    <span>Dados e Inteligência Artificial</span>
                 </button>
                 <button class="area-filter-btn" data-target="campo-bio">
                     <span>Bioinformática</span>
                 </button>
                 <button class="area-filter-btn" data-target="campo-dev">
-                    <span>Web & Infraestrutura</span>
+                    <span>Web e Infraestrutura</span>
                 </button>
             </div>
 
-            <!-- CAMPO 01: INTELIGÊNCIA ARTIFICIAL & SISTEMAS MULTI-AGENTE -->
-            <div class="area-field area-field-ia" id="campo-ia">
+            <div class="area-field" id="campo-dados-ia">
                 <div class="area-field-header">
                     <div>
-                        <span class="area-badge area-badge-ia">
-                            <svg width="10" height="10" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10"></circle></svg>
-                            Campo de Atuação 01 &middot; SEFAZ-RN
-                        </span>
-                        <h3 class="area-title">Inteligência Artificial & Sistemas Multi-Agente</h3>
+                        <span class="area-badge">Área 01 | HUBBI-IA e SEFAZ-RN</span>
+                        <h3 class="area-title">Engenharia de Dados, Machine Learning e Agentes</h3>
                         <p class="area-subtitle">
-                            Orquestração de agentes conversacionais orientados a grafos de decisão (LangGraph), busca semântica em normativas fiscais (RAG), classificação neural hierárquica (Dual-BERT), pipelines de MLOps com MLflow e automação corporativa no Oracle Database (PL/SQL e SKIP LOCKED).
+                            Pipelines ETL, padronização de catálogos automotivos, indicadores de qualidade de dados, modelos de classificação com BERT e MLflow, e arquitetura de microsserviços para agentes conversacionais em produção.
                         </p>
                     </div>
-                    <span class="area-count-pill">
-                        7 Soluções em Produção & Homologação
-                    </span>
+                    <span class="area-count-pill">HUBBI-IA + SEFAZ-RN</span>
                 </div>
 
-                <!-- Core Card: Sistema Agentes IA -->
-                <div class="arch-masterpiece" style="margin-bottom: 24px;">
+                <div class="arch-masterpiece">
                     <div class="arch-header">
                         <div class="arch-title-group">
-                            <span class="pill-featured">
-                                <svg width="10" height="10" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2"></polygon></svg>
-                                Arquitetura Central &middot; SEFAZ-RN
-                            </span>
-                            <h3 style="margin-top: 8px;">Ecossistema Agentes IA & Servidor FastMCP</h3>
+                            <span class="pill-featured">Projeto HUBBI-IA | IMD / UFRN</span>
+                            <h3>Engenharia de Dados e Catálogo Automotivo</h3>
                             <p>
-                                Plataforma de microsserviços em Python (Flask-RESTX) e Node.js para orquestração de múltiplos agentes em LangGraph, Servidor FastMCP via Server-Sent Events (SSE), memória Redis e telemetria MLflow.
+                                Atuação como Engenheiro de Dados Júnior na coleta, tratamento, padronização e validação de catálogos de fabricantes e distribuidores de autopeças, preparando bases estruturadas para modelos de autodiagnóstico veicular.
                             </p>
                         </div>
                     </div>
 
-                    <!-- PILARES DA ARQUITETURA -->
                     <div class="arch-pillars-grid">
                         <div class="arch-pillar-card">
                             <div class="pillar-icon">
-                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line></svg>
+                                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path></svg>
                             </div>
-                            <div class="pillar-title">Orquestração em Grafos</div>
-                            <div class="pillar-tech">LangGraph & LangChain</div>
+                            <div class="pillar-title">Ingestão e ETL</div>
+                            <div class="pillar-tech">Python, Pandas e PostgreSQL</div>
                             <p class="pillar-desc">
-                                Grafos StateGraph com nós de raciocínio, ciclos controlados, rotas determinísticas (0ms) e fallbacks cognitivos.
+                                Coleta, limpeza e normalização de dados automotivos e catálogos de autopeças vindos de múltiplas fontes.
                             </p>
                         </div>
 
                         <div class="arch-pillar-card">
                             <div class="pillar-icon">
-                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path></svg>
+                                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
                             </div>
-                            <div class="pillar-title">Estado & Sessão</div>
-                            <div class="pillar-tech">Redis Checkpointer</div>
+                            <div class="pillar-title">Padronização Textual</div>
+                            <div class="pillar-tech">Regex e RapidFuzz</div>
                             <p class="pillar-desc">
-                                Persistência de contexto conversacional multi-turn indexado por session_id com expiração automática (TTL 3600s).
+                                Extração e padronização de atributos e aplicações a partir de descrições textuais heterogêneas.
                             </p>
                         </div>
 
                         <div class="arch-pillar-card">
                             <div class="pillar-icon">
-                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"></path><path d="M18.7 8l-5.1 5.2-2.8-2.7L7 14.3"></path></svg>
+                                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
                             </div>
-                            <div class="pillar-title">Telemetria & Filas</div>
-                            <div class="pillar-tech">MLflow & RabbitMQ</div>
+                            <div class="pillar-title">Qualidade e Testes</div>
+                            <div class="pillar-tech">pytest e Validação</div>
                             <p class="pillar-desc">
-                                Rastreamento de tokens e latência no MLflow Tracing e publicação assíncrona de logs de auditoria em filas RabbitMQ.
+                                Rotinas de validação no fluxo de ingestão e geração de indicadores de completude, validade e consistência.
                             </p>
                         </div>
 
                         <div class="arch-pillar-card">
                             <div class="pillar-icon">
-                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect><rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect><line x1="6" y1="6" x2="6.01" y2="6"></line><line x1="6" y1="18" x2="6.01" y2="18"></line></svg>
+                                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect><rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect><line x1="6" y1="6" x2="6.01" y2="6"></line><line x1="6" y1="18" x2="6.01" y2="18"></line></svg>
                             </div>
-                            <div class="pillar-title">Servidor MCP & Resiliência</div>
-                            <div class="pillar-tech">FastMCP (SSE) & Circuit Breaker</div>
+                            <div class="pillar-title">Conectores e Orquestração</div>
+                            <div class="pillar-tech">Apache Airflow e FastAPI</div>
                             <p class="pillar-desc">
-                                Ferramentas desacopladas via Server-Sent Events, Feature Flags e fallback automático local para zero downtime.
+                                Implementação de conectores e integração de etapas de validação ao fluxo de dados da empresa parceira.
                             </p>
                         </div>
                     </div>
 
-                    <!-- Footer do Card Principal -->
+                    <div class="arch-footer-tags">
+                        <div class="tech-pill-row">
+                            <span class="tech-pill">Python</span>
+                            <span class="tech-pill">Pandas</span>
+                            <span class="tech-pill">PostgreSQL</span>
+                            <span class="tech-pill">Regex</span>
+                            <span class="tech-pill">RapidFuzz</span>
+                            <span class="tech-pill">FastAPI</span>
+                            <span class="tech-pill">Apache Airflow</span>
+                            <span class="tech-pill">pytest</span>
+                        </div>
+                        <span style="font-family: var(--font-mono); font-size: 0.74rem; color: var(--text-faint);">
+                            IMD / UFRN | Hubbi Tecnologia / FUNPEC
+                        </span>
+                    </div>
+                </div>
+
+                <div class="arch-masterpiece">
+                    <div class="arch-header">
+                        <div class="arch-title-group">
+                            <span class="pill-featured">Arquitetura Central | SEFAZ-RN</span>
+                            <h3>Sistema Multiagentes e Servidor FastMCP</h3>
+                            <p>
+                                Plataforma de microsserviços em Python (Flask-RESTX) e Node.js para orquestração de agentes em LangGraph, servidor FastMCP via Server-Sent Events (SSE), cache em Redis e registro de execuções no MLflow.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="arch-pillars-grid">
+                        <div class="arch-pillar-card">
+                            <div class="pillar-icon">
+                                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line></svg>
+                            </div>
+                            <div class="pillar-title">Orquestração em Grafos</div>
+                            <div class="pillar-tech">LangGraph e LangChain</div>
+                            <p class="pillar-desc">
+                                Grafos StateGraph com nós de decisão, ciclos controlados, rotas determinísticas e fallback para manter disponibilidade.
+                            </p>
+                        </div>
+
+                        <div class="arch-pillar-card">
+                            <div class="pillar-icon">
+                                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path></svg>
+                            </div>
+                            <div class="pillar-title">Estado e Sessão</div>
+                            <div class="pillar-tech">Redis Checkpointer</div>
+                            <p class="pillar-desc">
+                                Persistência de contexto conversacional por session_id com expiração automática (TTL).
+                            </p>
+                        </div>
+
+                        <div class="arch-pillar-card">
+                            <div class="pillar-icon">
+                                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"></path><path d="M18.7 8l-5.1 5.2-2.8-2.7L7 14.3"></path></svg>
+                            </div>
+                            <div class="pillar-title">Telemetria e Filas</div>
+                            <div class="pillar-tech">MLflow e RabbitMQ</div>
+                            <p class="pillar-desc">
+                                Rastreamento de tokens e latência no MLflow e envio assíncrono de logs de auditoria em filas RabbitMQ.
+                            </p>
+                        </div>
+
+                        <div class="arch-pillar-card">
+                            <div class="pillar-icon">
+                                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect><rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect><line x1="6" y1="6" x2="6.01" y2="6"></line><line x1="6" y1="18" x2="6.01" y2="18"></line></svg>
+                            </div>
+                            <div class="pillar-title">Servidor MCP e Resiliência</div>
+                            <div class="pillar-tech">FastMCP (SSE)</div>
+                            <p class="pillar-desc">
+                                Ferramentas desacopladas via Server-Sent Events, feature flags e fallback local.
+                            </p>
+                        </div>
+                    </div>
+
                     <div class="arch-footer-tags">
                         <div class="tech-pill-row">
                             <span class="tech-pill">Flask-RESTX</span>
                             <span class="tech-pill">LangGraph</span>
                             <span class="tech-pill">FastMCP (SSE)</span>
-                            <span class="tech-pill">Redis (TTL)</span>
+                            <span class="tech-pill">Redis</span>
                             <span class="tech-pill">RabbitMQ</span>
                             <span class="tech-pill">MLflow</span>
-                            <span class="tech-pill">Docker & K8s</span>
-                            <span class="tech-pill">Python 3.12</span>
+                            <span class="tech-pill">Docker</span>
+                            <span class="tech-pill">Kubernetes</span>
                         </div>
-                        <span style="font-family: var(--font-mono); font-size: 0.75rem; color: var(--text-faint);">
-                            Orquestração de Grafos &middot; SEFAZ-RN
+                        <span style="font-family: var(--font-mono); font-size: 0.74rem; color: var(--text-faint);">
+                            SEFAZ-RN | COTIN
                         </span>
                     </div>
                 </div>
 
-                <!-- Sub-grid de Agentes & APIs de IA -->
                 <div class="sub-bento-grid">
-                    <!-- AGENTE ODIN (ATENDIMENTO & MCP) [PRODUÇÃO] -->
-                    <div class="bento-card" style="border-top: 3px solid #10b981;">
+                    <div class="bento-card">
                         <div>
                             <div class="card-category">
-                                <span>Atendimento &middot; SEFAZ-RN</span>
-                                <span class="status-badge-prod"><span class="status-dot"></span>Em Produção</span>
+                                <span>Atendimento | SEFAZ-RN</span>
+                                <span class="card-tag">Produção</span>
                             </div>
                             <h4 class="bento-card-title">Agente Odin</h4>
                             <p class="bento-card-desc">
@@ -1492,24 +1342,22 @@
                             <div class="tech-pill-row">
                                 <span class="tech-pill">WebSockets</span>
                                 <span class="tech-pill">Node.js</span>
-                                <span class="tech-pill">FastMCP (SSE)</span>
+                                <span class="tech-pill">FastMCP</span>
                                 <span class="tech-pill">Tavily</span>
-                                <span class="tech-pill">LangChain</span>
                                 <span class="tech-pill">Mattermost</span>
                             </div>
                         </div>
                     </div>
 
-                    <!-- AGENTE EFD (LEGISLAÇÃO FISCAL SPED) [PRODUÇÃO] -->
-                    <div class="bento-card" style="border-top: 3px solid #10b981;">
+                    <div class="bento-card">
                         <div>
                             <div class="card-category">
-                                <span>Consultoria SPED &middot; SEFAZ-RN</span>
-                                <span class="status-badge-prod"><span class="status-dot"></span>Em Produção</span>
+                                <span>Consultoria SPED | SEFAZ-RN</span>
+                                <span class="card-tag">Produção</span>
                             </div>
                             <h4 class="bento-card-title">Agente EFD</h4>
                             <p class="bento-card-desc">
-                                Consultor em Escrituração Fiscal Digital com StateGraph determinístico no LangGraph, recuperando legislação no ChromaDB e citando fontes jurídicas oficiais nos laudos fiscais.
+                                Consultor em Escrituração Fiscal Digital (EFD/ICMS) com grafos de decisão no LangGraph e busca semântica em legislação no ChromaDB.
                             </p>
                         </div>
                         <div class="bento-card-footer">
@@ -1517,47 +1365,43 @@
                                 <span class="tech-pill">StateGraph</span>
                                 <span class="tech-pill">ChromaDB</span>
                                 <span class="tech-pill">SPED/EFD</span>
-                                <span class="tech-pill">ICMS</span>
                                 <span class="tech-pill">FastEmbed</span>
                                 <span class="tech-pill">Python</span>
                             </div>
                         </div>
                     </div>
 
-                    <!-- TRIAGEM DUAL-BERT & MLOPS [EXTRANET 2 - HOMOLOGAÇÃO] -->
-                    <div class="bento-card" style="border-top: 3px solid #f59e0b;">
+                    <div class="bento-card">
                         <div>
                             <div class="card-category">
-                                <span>Deep Learning & MLOps &middot; SEFAZ-RN</span>
-                                <span class="status-badge-homolog"><span class="status-dot"></span>Extranet 2 · Homolog</span>
+                                <span>Machine Learning | SEFAZ-RN</span>
+                                <span class="card-tag">MLOps</span>
                             </div>
-                            <h4 class="bento-card-title">Triagem Dual-BERT & MLOps</h4>
+                            <h4 class="bento-card-title">Classificação Fiscal (BERT e MLflow)</h4>
                             <p class="bento-card-desc">
-                                Fine-Tuning de modelos BERT neurais em PyTorch (CUDA 12.1) para classificação hierárquica (Assunto e Órgão), benchmark de 12 modelos com BayesSearchCV (MCC) e versionamento contínuo no MLflow Model Registry.
+                                Fine-tuning de modelos BERT em PyTorch (CUDA) para classificação de demandas fiscais por assunto e órgão, com otimização bayesiana (BayesSearchCV) e versionamento no MLflow.
                             </p>
                         </div>
                         <div class="bento-card-footer">
                             <div class="tech-pill-row">
-                                <span class="tech-pill">PyTorch (CUDA)</span>
-                                <span class="tech-pill">Dual-BERT</span>
+                                <span class="tech-pill">PyTorch</span>
+                                <span class="tech-pill">BERT</span>
                                 <span class="tech-pill">Scikit-Learn</span>
-                                <span class="tech-pill">BayesSearchCV (MCC)</span>
+                                <span class="tech-pill">LightGBM</span>
                                 <span class="tech-pill">MLflow</span>
-                                <span class="tech-pill">bge-m3</span>
                             </div>
                         </div>
                     </div>
 
-                    <!-- WORKER ORACLE PL/SQL & AUTOMAÇÃO [EXTRANET 2 - HOMOLOGAÇÃO] -->
-                    <div class="bento-card" style="border-top: 3px solid #f59e0b;">
+                    <div class="bento-card">
                         <div>
                             <div class="card-category">
-                                <span>Banco Corporativo &middot; SEFAZ-RN</span>
-                                <span class="status-badge-homolog"><span class="status-dot"></span>Extranet 2 · Homolog</span>
+                                <span>Automação | SEFAZ-RN</span>
+                                <span class="card-tag">Oracle PL/SQL</span>
                             </div>
-                            <h4 class="bento-card-title">Worker Oracle & Automação</h4>
+                            <h4 class="bento-card-title">Worker Oracle e Dashboards</h4>
                             <p class="bento-card-desc">
-                                Worker concorrente integrado a Stored Procedures em PL/SQL no Oracle Database, com triagem e revisão para roteamento entre 20 setores e acompanhamento em Streamlit.
+                                Worker concorrente ligado a Stored Procedures em PL/SQL no Oracle Database para triagem e distribuição de chamados tributários, com painéis em Streamlit e Plotly.
                             </p>
                         </div>
                         <div class="bento-card-footer">
@@ -1567,111 +1411,78 @@
                                 <span class="tech-pill">SKIP LOCKED</span>
                                 <span class="tech-pill">Streamlit</span>
                                 <span class="tech-pill">Plotly</span>
-                                <span class="tech-pill">Enelvo</span>
                             </div>
                         </div>
                     </div>
 
-                    <!-- AGENTE TALITA (PORTAL UVT) [PORTAL UVT - HOMOLOGAÇÃO] -->
-                    <div class="bento-card" style="border-top: 3px solid #f59e0b;">
+                    <div class="bento-card">
                         <div>
                             <div class="card-category">
-                                <span>Busca Normativa &middot; SEFAZ-RN</span>
-                                <span class="status-badge-homolog"><span class="status-dot"></span>Portal UVT · Homolog</span>
+                                <span>Busca Semântica | SEFAZ-RN</span>
+                                <span class="card-tag">Portal UVT</span>
                             </div>
                             <h4 class="bento-card-title">Agente Talita</h4>
                             <p class="bento-card-desc">
-                                Assistente virtual integrada ao Portal UVT para suporte ao contribuinte, com busca de legislação em ChromaDB e processamento estruturado de documentos fiscais.
+                                Assistente virtual no Portal UVT para atendimento ao contribuinte, combinando busca em documentos fiscais no ChromaDB com anonimização de dados sensíveis (LGPD).
                             </p>
                         </div>
                         <div class="bento-card-footer">
                             <div class="tech-pill-row">
-                                <span class="tech-pill">Portal UVT</span>
                                 <span class="tech-pill">ChromaDB</span>
                                 <span class="tech-pill">FastEmbed</span>
-                                <span class="tech-pill">DeepSeek</span>
-                                <span class="tech-pill">Legislação</span>
+                                <span class="tech-pill">RAG</span>
+                                <span class="tech-pill">LGPD</span>
+                                <span class="tech-pill">Python</span>
                             </div>
                         </div>
                     </div>
 
-                    <!-- AGENTE TICKET (ITSM CITSMART) -->
                     <div class="bento-card">
                         <div>
                             <div class="card-category">
-                                <span>Automação N1/N2 &middot; SEFAZ-RN</span>
-                                <span style="color: var(--primary);">ITSM Citsmart</span>
+                                <span>Automação | SEFAZ-RN</span>
+                                <span class="card-tag">ITSM</span>
                             </div>
-                            <h4 class="bento-card-title">Ticket Agent & RPA</h4>
+                            <h4 class="bento-card-title">Ticket Agent e RPA</h4>
                             <p class="bento-card-desc">
-                                Triagem em 6 nós no LangGraph com arquitetura híbrida (0ms), worker PostgreSQL (SKIP LOCKED) e robô Selenium Headless para validação de evidências e roteamento a auditores.
+                                Triagem de chamados no LangGraph integrada a worker em PostgreSQL (SKIP LOCKED) e automação com Selenium Headless para validação e roteamento.
                             </p>
                         </div>
                         <div class="bento-card-footer">
                             <div class="tech-pill-row">
                                 <span class="tech-pill">LangGraph</span>
                                 <span class="tech-pill">PostgreSQL</span>
-                                <span class="tech-pill">Selenium RPA</span>
+                                <span class="tech-pill">Selenium</span>
                                 <span class="tech-pill">Mattermost</span>
                                 <span class="tech-pill">Python</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- AGENTE SOFIA (MULTIMODAL / POSTOS FISCAIS) -->
-                    <div class="bento-card">
-                        <div>
-                            <div class="card-category">
-                                <span>Fiscalização de Trânsito &middot; SEFAZ-RN</span>
-                                <span style="color: var(--emerald);">Telegram & Oracle</span>
-                            </div>
-                            <h4 class="bento-card-title">Agente Sofia</h4>
-                            <p class="bento-card-desc">
-                                Atendimento a motoristas conectado ao Oracle SIGAT, visão computacional (pyzbar) para extração da chave de NF-e, Geofencing Haversine e síntese de voz (gTTS).
-                            </p>
-                        </div>
-                        <div class="bento-card-footer">
-                            <div class="tech-pill-row">
-                                <span class="tech-pill">Telegram</span>
-                                <span class="tech-pill">Oracle SIGAT</span>
-                                <span class="tech-pill">pyzbar</span>
-                                <span class="tech-pill">gTTS</span>
-                                <span class="tech-pill">Haversine</span>
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
 
-            <!-- CAMPO 02: BIOINFORMÁTICA -->
-            <div class="area-field area-field-bio" id="campo-bio">
+            <div class="area-field" id="campo-bio">
                 <div class="area-field-header">
                     <div>
-                        <span class="area-badge area-badge-bio">
-                            <svg width="10" height="10" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10"></circle></svg>
-                            Campo de Atuação 02 &middot; BioME / UFRN
-                        </span>
+                        <span class="area-badge">Área 02 | BioME / UFRN</span>
                         <h3 class="area-title">Bioinformática</h3>
                         <p class="area-subtitle">
-                            Análise de expressão gênica (RNA-seq), modelagem computacional de redes complexas e automação de pipelines para pesquisa biológica.
+                            Análise de expressão gênica (RNA-seq), modelagem de redes gênicas e administração de ambientes Linux de alto desempenho para pesquisa biológica.
                         </p>
                     </div>
-                    <span class="area-count-pill">
-                        2 Projetos de Pesquisa (PIBIC)
-                    </span>
+                    <span class="area-count-pill">2 Projetos PIBIC / PROPESQ</span>
                 </div>
 
                 <div class="sub-grid-2col">
-                    <!-- PROJETO DALMOLIN -->
-                    <div class="bento-card" style="border-left: 3px solid var(--emerald);">
+                    <div class="bento-card">
                         <div>
                             <div class="card-category">
-                                <span>Transcriptômica &middot; BioME / UFRN</span>
-                                <span style="color: var(--emerald);">PIA21320-2023</span>
+                                <span>Transcriptômica | BioME / UFRN</span>
+                                <span class="card-tag">PIA21320-2023</span>
                             </div>
-                            <h4 class="bento-card-title">Transcriptômica & Modelagem de Redes Biológicas</h4>
+                            <h4 class="bento-card-title">Transcriptômica e Modelagem de Redes Biológicas</h4>
                             <p class="bento-card-desc">
-                                Pesquisa em expressão gênica (RNA-seq) e análise de redes regulatórias com TreeAndLeaf e redes booleanas em R (Projeto PIA21320-2023).
+                                Análise de expressão gênica (RNA-seq) e modelagem de redes gênicas com TreeAndLeaf e redes booleanas em R e Shell Script (Orientador: Prof. Rodrigo Dalmolin).
                             </p>
                         </div>
                         <div class="bento-card-footer">
@@ -1685,22 +1496,21 @@
                         </div>
                     </div>
 
-                    <!-- PROJETO JORGE ESTEFANO -->
-                    <div class="bento-card" style="border-left: 3px solid #06b6d4;">
+                    <div class="bento-card">
                         <div>
                             <div class="card-category">
-                                <span>Infraestrutura Científica &middot; BioME / UFRN</span>
-                                <span style="color: #06b6d4;">PIT20207-2022</span>
+                                <span>Infraestrutura Científica | BioME / UFRN</span>
+                                <span class="card-tag">PIT20207-2022</span>
                             </div>
-                            <h4 class="bento-card-title">Ambientes Computacionais para Bioinformática</h4>
+                            <h4 class="bento-card-title">Servidores Linux para Bioinformática</h4>
                             <p class="bento-card-desc">
-                                Configuração e suporte a servidores Linux de alta performance e ambientes computacionais para pesquisa genômica (Projeto PIT20207-2022).
+                                Configuração, suporte e administração de servidores Linux de alto desempenho e ferramentas computacionais para pesquisa genômica (Orientador: Prof. Jorge Estefano).
                             </p>
                         </div>
                         <div class="bento-card-footer">
                             <div class="tech-pill-row">
-                                <span class="tech-pill">Linux/Bash</span>
-                                <span class="tech-pill">Servidores de Pesquisa</span>
+                                <span class="tech-pill">Linux / Bash</span>
+                                <span class="tech-pill">HPC</span>
                                 <span class="tech-pill">Docker</span>
                                 <span class="tech-pill">Bioinformática</span>
                             </div>
@@ -1709,35 +1519,28 @@
                 </div>
             </div>
 
-            <!-- CAMPO 03: WEB & INFRAESTRUTURA DE TI -->
-            <div class="area-field area-field-dev" id="campo-dev">
+            <div class="area-field" id="campo-dev">
                 <div class="area-field-header">
                     <div>
-                        <span class="area-badge area-badge-dev">
-                            <svg width="10" height="10" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10"></circle></svg>
-                            Campo de Atuação 03 &middot; LBMG & IFRN
-                        </span>
-                        <h3 class="area-title">Web & Infraestrutura de TI</h3>
+                        <span class="area-badge">Área 03 | LBMG e IFRN</span>
+                        <h3 class="area-title">Web e Infraestrutura de TI</h3>
                         <p class="area-subtitle">
-                            Desenvolvimento de portais web para laboratórios de pesquisa, gestão de bancos de dados relacionais e suporte a infraestrutura computacional.
+                            Desenvolvimento e manutenção de portais para laboratórios universitários, gestão de bancos relacionais e suporte técnico.
                         </p>
                     </div>
-                    <span class="area-count-pill">
-                        2 Experiências Práticas
-                    </span>
+                    <span class="area-count-pill">2 Experiências Anteriores</span>
                 </div>
 
                 <div class="sub-grid-2col">
-                    <!-- LBMG -->
-                    <div class="bento-card" style="border-left: 3px solid var(--amber);">
+                    <div class="bento-card">
                         <div>
                             <div class="card-category">
-                                <span>Desenvolvimento Web &middot; LBMG / UFRN</span>
-                                <span style="color: var(--amber);">Portal & Sistemas</span>
+                                <span>Desenvolvimento Web | LBMG / UFRN</span>
+                                <span class="card-tag">2024 - 2025</span>
                             </div>
-                            <h4 class="bento-card-title">Portal & Aplicações Web LBMG</h4>
+                            <h4 class="bento-card-title">Portal e Aplicações Web do LBMG</h4>
                             <p class="bento-card-desc">
-                                Desenvolvimento e manutenção do portal web do laboratório em PHP (Laravel), JavaScript e MySQL, além de suporte a pesquisadores.
+                                Desenvolvimento e manutenção do portal web do laboratório usando PHP (Laravel), JavaScript e MySQL, além de suporte aos pesquisadores.
                             </p>
                         </div>
                         <div class="bento-card-footer">
@@ -1751,16 +1554,15 @@
                         </div>
                     </div>
 
-                    <!-- AQUATEC / IFRN -->
-                    <div class="bento-card" style="border-left: 3px solid var(--primary);">
+                    <div class="bento-card">
                         <div>
                             <div class="card-category">
-                                <span>Suporte Técnico &middot; AQUATEC Ltda.</span>
-                                <span style="color: var(--primary);">IFRN Canguaretama</span>
+                                <span>Suporte Técnico | AQUATEC Ltda.</span>
+                                <span class="card-tag">IFRN/CANG</span>
                             </div>
-                            <h4 class="bento-card-title">Infraestrutura & Suporte Técnico de Informática</h4>
+                            <h4 class="bento-card-title">Suporte Técnico e Rotinas de TI</h4>
                             <p class="bento-card-desc">
-                                Suporte técnico a sistemas operacionais e hardware, manutenção preventiva de equipamentos e rotinas operacionais em banco de dados.
+                                Suporte técnico a sistemas operacionais e hardware, manutenção preventiva de computadores e acompanhamento de rotinas em banco de dados.
                             </p>
                         </div>
                         <div class="bento-card-footer">
@@ -1776,9 +1578,6 @@
             </div>
         </section>
 
-        <!-- =======================================================
-             TIMELINE DE EXPERIÊNCIA
-             ======================================================= -->
         <section class="timeline-section" id="experiencia">
             <div class="section-header">
                 <div>
@@ -1790,281 +1589,278 @@
             <div class="timeline-container">
                 <div class="timeline-line"></div>
 
-                <!-- SEFAZ -->
                 <div class="timeline-entry">
                     <div class="timeline-marker"></div>
                     <div class="timeline-box">
                         <div class="entry-top">
-                            <span class="entry-org">SEFAZ | RN — Secretaria de Estado da Tributação</span>
-                            <span class="entry-date">Fev/2026 – Presente</span>
+                            <span class="entry-org">IMD / UFRN - Projeto HUBBI-IA (Hubbi Tecnologia / FUNPEC)</span>
+                            <span class="entry-date">Nov/2026 - Presente</span>
                         </div>
-                        <div class="entry-role">Estagiário em Ciência de Dados e Inteligência Artificial — Natal/RN</div>
+                        <div class="entry-role">Engenheiro de Dados Júnior (Bolsista) | Natal/RN</div>
                         <ul class="entry-list">
-                            <li>Desenvolvimento e sustentação de microsserviços em <strong>Python (Flask)</strong> e <strong>Node.js</strong> para os agentes Odin e EFD em produção, utilizando <strong>RabbitMQ</strong> para mensageria assíncrona, <strong>Redis</strong> para cache e integração via <strong>FastMCP (SSE)</strong> e <strong>LangGraph</strong>.</li>
-                            <li>Construção de pipelines de classificação de demandas fiscais com modelos <strong>BERT (PyTorch)</strong> e algoritmos de Machine Learning (<strong>Scikit-Learn e LightGBM</strong>), com rastreamento de experimentos e versionamento de modelos no <strong>MLflow</strong>.</li>
-                            <li>Automação de rotinas integradas a Stored Procedures em <strong>PL/SQL (Oracle Database)</strong> para triagem e distribuição de chamados tributários, com monitoramento em tempo real via dashboards em <strong>Streamlit e Plotly</strong>.</li>
-                            <li>Implementação do assistente virtual <strong>Talita</strong> no Portal UVT, utilizando busca semântica em documentos com <strong>ChromaDB</strong> e módulo de anonimização de dados sensíveis em conformidade com a LGPD.</li>
+                            <li>Coleta, tratamento, limpeza e normalização de dados automotivos e catálogos de fabricantes e distribuidores de autopeças, usando Python, Pandas, Regex e SQL (PostgreSQL).</li>
+                            <li>Implementação de conectores, pipelines ETL e rotinas de validação no fluxo de ingestão de dados da empresa parceira, com testes automatizados em pytest e integração em Apache Airflow.</li>
+                            <li>Estruturação de bases de dados para modelos de autodiagnóstico veicular e geração de indicadores de qualidade dos dados tratados (completude, validade e consistência).</li>
                         </ul>
                     </div>
                 </div>
 
-                <!-- BioME UFRN -->
                 <div class="timeline-entry">
                     <div class="timeline-marker"></div>
                     <div class="timeline-box">
                         <div class="entry-top">
-                            <span class="entry-org">BioME | UFRN — Centro Multiusuário de Bioinformática</span>
-                            <span class="entry-date">Jun/2024 – Ago/2026</span>
+                            <span class="entry-org">SEFAZ-RN - Secretaria de Estado da Tributação (COTIN)</span>
+                            <span class="entry-date">Fev/2026 - Presente</span>
                         </div>
-                        <div class="entry-role">Bolsista de Iniciação Científica (PIBIC / PROPESQ) — Natal/RN</div>
+                        <div class="entry-role">Estagiário em Ciência de Dados e Inteligência Artificial | Natal/RN</div>
                         <ul class="entry-list">
-                            <li><strong>Projeto PIA21320-2023 (Set/2025 – Ago/2026):</strong> Investigação em transcriptômica (RNA-seq) e modelagem da dinâmica biológica com TreeAndLeaf e redes booleanas em R (Bioconductor) — Orientador: Prof. Rodrigo Dalmolin.</li>
-                            <li><strong>Projeto PIT20207-2022 (Jun/2024 – Jan/2025):</strong> Administração, parametrização e suporte técnico a servidores Linux de alta performance dedicados a processamento bioinformático e gestão de bases de dados biológicos — Orientador: Prof. Jorge Estefano.</li>
+                            <li>Desenvolvimento e manutenção de microsserviços em Python (Flask) e Node.js para os agentes Odin e EFD em produção, usando RabbitMQ para filas assíncronas, Redis para cache e integração via FastMCP (SSE) e LangGraph.</li>
+                            <li>Construção de pipelines de classificação de demandas fiscais com BERT (PyTorch), Scikit-Learn e LightGBM, acompanhando experimentos e versões de modelos no MLflow.</li>
+                            <li>Automação de rotinas ligadas a Stored Procedures em PL/SQL (Oracle Database) para triagem e distribuição de chamados tributários, com acompanhamento via dashboards em Streamlit e Plotly.</li>
+                            <li>Desenvolvimento do assistente virtual Talita no Portal UVT, com busca semântica em documentos fiscais no ChromaDB e módulo de anonimização de dados sensíveis para atender à LGPD.</li>
                         </ul>
                     </div>
                 </div>
 
-                <!-- LBMG -->
                 <div class="timeline-entry">
                     <div class="timeline-marker"></div>
                     <div class="timeline-box">
                         <div class="entry-top">
-                            <span class="entry-org">LBMG | UFRN — Laboratório de Biologia Molecular e Genômica</span>
-                            <span class="entry-date">Mar/2024 – Ago/2025</span>
+                            <span class="entry-org">BioME / UFRN - Centro Multiusuário de Bioinformática</span>
+                            <span class="entry-date">Jun/2024 - Ago/2026</span>
                         </div>
-                        <div class="entry-role">Suporte Técnico e Desenvolvimento Web — Natal/RN</div>
+                        <div class="entry-role">Bolsista de Iniciação Científica (PIBIC / PROPESQ) | Natal/RN</div>
                         <ul class="entry-list">
-                            <li>Desenvolvimento full-stack e modernização de funcionalidades do portal web institucional utilizando PHP (Laravel), JavaScript e MySQL.</li>
-                            <li>Suporte técnico à infraestrutura computacional do laboratório, manutenção preventiva e auxílio aos pesquisadores.</li>
+                            <li>Projeto PIA21320-2023 (Set/2025 - Ago/2026): análise de dados de transcriptômica (RNA-seq) e modelagem de redes gênicas com TreeAndLeaf e redes booleanas em R e Shell (Orientador: Prof. Rodrigo Dalmolin).</li>
+                            <li>Projeto PIT20207-2022 (Jun/2024 - Jan/2025): configuração, suporte e administração de servidores Linux de alto desempenho e ferramentas computacionais para bioinformática (Orientador: Prof. Jorge Estefano).</li>
                         </ul>
                     </div>
                 </div>
 
-                <!-- AQUATEC -->
+                <div class="timeline-entry">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-box">
+                        <div class="entry-top">
+                            <span class="entry-org">LBMG / UFRN - Laboratório de Biologia Molecular e Genômica</span>
+                            <span class="entry-date">Mar/2024 - Ago/2025</span>
+                        </div>
+                        <div class="entry-role">Suporte Técnico e Desenvolvimento Web | Natal/RN</div>
+                        <ul class="entry-list">
+                            <li>Desenvolvimento e manutenção do portal e aplicações web do laboratório com PHP (Laravel), JavaScript e MySQL.</li>
+                            <li>Montagem, manutenção preventiva de computadores e apoio técnico aos pesquisadores do laboratório.</li>
+                        </ul>
+                    </div>
+                </div>
+
                 <div class="timeline-entry">
                     <div class="timeline-marker"></div>
                     <div class="timeline-box">
                         <div class="entry-top">
                             <span class="entry-org">AQUATEC Ltda.</span>
-                            <span class="entry-date">Fev/2021 – Jan/2022</span>
+                            <span class="entry-date">Fev/2021 - Jan/2022</span>
                         </div>
-                        <div class="entry-role">Estágio Técnico de Informática (IFRN/CANG) — Canguaretama/RN</div>
+                        <div class="entry-role">Estágio Técnico de Informática (IFRN/CANG) | Canguaretama/RN</div>
                         <ul class="entry-list">
-                            <li>Atendimento técnico a usuários, manutenção corretiva de hardware e suporte a sistemas operacionais Linux e Windows.</li>
-                            <li>Acompanhamento operacional de rotinas e consultas a banco de dados corporativo.</li>
+                            <li>Atendimento técnico, manutenção de hardware e suporte a sistemas operacionais Linux e Windows.</li>
+                            <li>Acompanhamento de rotinas e consultas em banco de dados.</li>
                         </ul>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- =======================================================
-             MATRIZ DE HABILIDADES
-             ======================================================= -->
         <section class="skills-section" id="habilidades">
             <div class="section-header">
                 <div>
-                    <span class="section-eyebrow">Stack Tecnológico</span>
+                    <span class="section-eyebrow">Ferramentas</span>
                     <h2 class="section-title">Habilidades Técnicas</h2>
                 </div>
             </div>
 
             <div class="skills-grid-modern">
-                <!-- LINGUAGENS -->
                 <div class="skill-box-modern">
                     <div class="skill-cat-header">
                         <svg viewBox="0 0 24 24" fill="none"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
-                        <span>Linguagens de Programação</span>
+                        <span>Linguagens</span>
                     </div>
                     <div class="chips-container">
                         <span class="chip">Python</span>
-                        <span class="chip">Node.js (JavaScript)</span>
-                        <span class="chip">R</span>
-                        <span class="chip">PL/SQL</span>
                         <span class="chip">SQL</span>
+                        <span class="chip">PL/SQL</span>
+                        <span class="chip">R</span>
                         <span class="chip">Shell Script (Bash)</span>
-                        <span class="chip">PHP (Laravel)</span>
-                        <span class="chip">Java (básico)</span>
+                        <span class="chip">JavaScript (Node.js)</span>
                     </div>
                 </div>
 
-                <!-- MACHINE LEARNING & DEEP LEARNING -->
+                <div class="skill-box-modern">
+                    <div class="skill-cat-header">
+                        <svg viewBox="0 0 24 24" fill="none"><path d="M3 3v18h18"></path><path d="M18.7 8l-5.1 5.2-2.8-2.7L7 14.3"></path></svg>
+                        <span>Engenharia de Dados e ETL</span>
+                    </div>
+                    <div class="chips-container">
+                        <span class="chip">Pandas</span>
+                        <span class="chip">NumPy</span>
+                        <span class="chip">Regex</span>
+                        <span class="chip">RapidFuzz</span>
+                        <span class="chip">Apache Airflow</span>
+                        <span class="chip">Qualidade de Dados</span>
+                        <span class="chip">Jupyter</span>
+                        <span class="chip">Matplotlib / Seaborn</span>
+                    </div>
+                </div>
+
                 <div class="skill-box-modern">
                     <div class="skill-cat-header">
                         <svg viewBox="0 0 24 24" fill="none"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"></path></svg>
-                        <span>Machine Learning, Deep Learning & MLOps</span>
+                        <span>Machine Learning e MLOps</span>
                     </div>
                     <div class="chips-container">
-                        <span class="chip">PyTorch (CUDA 12.1)</span>
+                        <span class="chip">PyTorch</span>
                         <span class="chip">Hugging Face (BERT)</span>
-                        <span class="chip">Scikit-Learn (Pipelines)</span>
-                        <span class="chip">LightGBM / XGBoost</span>
-                        <span class="chip">BayesSearchCV (MCC)</span>
-                        <span class="chip">MLflow Model Registry</span>
-                        <span class="chip">Embeddings (bge-m3)</span>
-                        <span class="chip">CalibratedClassifierCV</span>
+                        <span class="chip">Scikit-Learn</span>
+                        <span class="chip">LightGBM</span>
+                        <span class="chip">XGBoost</span>
+                        <span class="chip">Sentence-Transformers</span>
+                        <span class="chip">Otimização Bayesiana</span>
+                        <span class="chip">MLflow</span>
                     </div>
                 </div>
 
-                <!-- IA GENERATIVA & AGENTES -->
                 <div class="skill-box-modern">
                     <div class="skill-cat-header">
                         <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10"></circle><polygon points="12 6 12 12 16 14"></polygon></svg>
-                        <span>Sistemas Inteligentes & NLP</span>
+                        <span>NLP e Sistemas Inteligentes</span>
                     </div>
                     <div class="chips-container">
                         <span class="chip">LangGraph</span>
-                        <span class="chip">FastMCP</span>
-                        <span class="chip">LangChain</span>
-                        <span class="chip">Busca Semântica</span>
+                        <span class="chip">FastMCP (SSE)</span>
                         <span class="chip">ChromaDB</span>
-                        <span class="chip">FastEmbed</span>
+                        <span class="chip">RAG</span>
+                        <span class="chip">Busca Semântica</span>
+                        <span class="chip">NLTK</span>
                         <span class="chip">Anonimização LGPD</span>
-                        <span class="chip">DeepSeek / OpenAI</span>
                     </div>
                 </div>
 
-                <!-- BANCOS DE DADOS & MENAGENS -->
                 <div class="skill-box-modern">
                     <div class="skill-cat-header">
                         <svg viewBox="0 0 24 24" fill="none"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path></svg>
-                        <span>Bancos de Dados, Cache & Mensageria</span>
+                        <span>Bancos, Filas e APIs</span>
                     </div>
                     <div class="chips-container">
-                        <span class="chip">Oracle Database (SIGAT)</span>
-                        <span class="chip">FOR UPDATE SKIP LOCKED</span>
-                        <span class="chip">PL/SQL & Oracle Wallet</span>
                         <span class="chip">PostgreSQL</span>
-                        <span class="chip">Redis (Sessão TTL)</span>
+                        <span class="chip">Oracle Database (PL/SQL)</span>
+                        <span class="chip">Redis</span>
                         <span class="chip">RabbitMQ (AMQP)</span>
-                        <span class="chip">ChromaDB</span>
-                        <span class="chip">MySQL / SQLite</span>
+                        <span class="chip">SQLite</span>
+                        <span class="chip">FastAPI</span>
+                        <span class="chip">Flask-RESTX (Swagger)</span>
+                        <span class="chip">Pydantic / SQLAlchemy</span>
+                        <span class="chip">Streamlit / Plotly</span>
                     </div>
                 </div>
 
-                <!-- BACKEND & DASHBOARDS -->
-                <div class="skill-box-modern">
-                    <div class="skill-cat-header">
-                        <svg viewBox="0 0 24 24" fill="none"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
-                        <span>Backend, APIs & Dashboards</span>
-                    </div>
-                    <div class="chips-container">
-                        <span class="chip">Flask & Flask-RESTX</span>
-                        <span class="chip">Express.js (Node.js)</span>
-                        <span class="chip">Streamlit</span>
-                        <span class="chip">Plotly Express</span>
-                        <span class="chip">APIs RESTful & Swagger</span>
-                        <span class="chip">WebSockets</span>
-                        <span class="chip">Pydantic & SQLAlchemy</span>
-                        <span class="chip">Gunicorn / Uvicorn</span>
-                    </div>
-                </div>
-
-                <!-- DEVOPS & BIOINFORMÁTICA -->
                 <div class="skill-box-modern">
                     <div class="skill-cat-header">
                         <svg viewBox="0 0 24 24" fill="none"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path></svg>
-                        <span>DevOps, Automação & Bioinformática</span>
+                        <span>DevOps, Testes e Bioinformática</span>
                     </div>
                     <div class="chips-container">
-                        <span class="chip">Docker & Compose</span>
+                        <span class="chip">Docker / Compose</span>
                         <span class="chip">Kubernetes</span>
-                        <span class="chip">Selenium Headless (RPA)</span>
-                        <span class="chip">pyzbar (Visão Computacional)</span>
-                        <span class="chip">Transcriptômica (RNA-seq)</span>
+                        <span class="chip">Git / GitLab CI/CD</span>
+                        <span class="chip">Linux</span>
+                        <span class="chip">pytest</span>
+                        <span class="chip">Ruff</span>
+                        <span class="chip">Selenium</span>
+                        <span class="chip">RNA-seq</span>
                         <span class="chip">TreeAndLeaf</span>
-                        <span class="chip">Redes Booleanas</span>
-                        <span class="chip">Git / GitHub</span>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- FORMAÇÃO ACADÊMICA -->
         <section class="edu-section" id="formacao">
             <div class="section-header">
                 <div>
                     <span class="section-eyebrow">Formação</span>
-                    <h2 class="section-title">Educação Acadêmica</h2>
+                    <h2 class="section-title">Formação Acadêmica</h2>
                 </div>
             </div>
 
             <div class="edu-deck">
                 <div class="edu-card-modern">
                     <h3 class="edu-card-title">Bacharelado em Tecnologia da Informação</h3>
-                    <div class="edu-card-inst">Instituto Metrópole Digital — UFRN (IMD/UFRN)</div>
-                    <div class="edu-card-date">Fevereiro de 2024 – Em andamento</div>
+                    <div class="edu-card-inst">Instituto Metrópole Digital, Universidade Federal do RN (IMD/UFRN)</div>
+                    <div class="edu-card-date">Fevereiro de 2024 - Em andamento</div>
                 </div>
 
                 <div class="edu-card-modern">
-                    <h3 class="edu-card-title">Técnico em Informática (Integrado)</h3>
-                    <div class="edu-card-inst">Instituto Federal do Rio Grande do Norte (IFRN/CANG)</div>
-                    <div class="edu-card-date">Fevereiro de 2017 – Dezembro de 2021</div>
+                    <h3 class="edu-card-title">Técnico em Tecnologia da Informação</h3>
+                    <div class="edu-card-inst">Instituto Federal de Educação, Ciência e Tecnologia do RN (IFRN)</div>
+                    <div class="edu-card-date">Fevereiro de 2017 - Dezembro de 2021 (Integrado)</div>
                 </div>
             </div>
         </section>
 
-        <!-- CTA SECTION -->
         <div class="cta-card-modern">
-            <h2 class="cta-heading">Vamos construir algo incrível juntos?</h2>
+            <h2 class="cta-heading">Contato</h2>
             <p class="cta-paragraph">
-                Aberto a oportunidades em Inteligência Artificial, Ciência de Dados, Bioinformática e colaborações em projetos de pesquisa e desenvolvimento.
+                Disponível para conversar sobre projetos e oportunidades em Engenharia de Dados, Ciência de Dados, Machine Learning e Bioinformática.
             </p>
             <div style="display: flex; justify-content: center; gap: 12px; flex-wrap: wrap;">
-                <a href="mailto:douglasnunes.132@ufrn.edu.br" class="btn btn-primary btn-pill">
+                <a href="mailto:douglas.nunes.132@ufrn.edu.br" class="btn btn-primary btn-pill">
                     <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
-                    Conversar por E-mail
+                    Enviar E-mail
                 </a>
                 <a href="https://www.linkedin.com/in/douglas-nunes-da-silva-78a95319b/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-pill">
-                    Ver Perfil no LinkedIn
+                    LinkedIn
                 </a>
             </div>
         </div>
 
     </main>
 
-    <!-- FOOTER -->
     <footer class="footer-modern">
         <div class="container">
             <p>
-                &copy; 2026 Douglas Nunes da Silva &middot; Hospedado no 
+                &copy; 2026 Douglas Nunes da Silva |
                 <a href="https://pages.github.com" target="_blank" rel="noopener noreferrer">GitHub Pages</a>
             </p>
             <p style="margin-top: 6px;">
-                <a href="curriculo_douglas_nunes.html" target="_blank">Acessar versão clássica impressa do currículo (A4)</a>
+                <a href="curriculo_douglas_nunes.html" target="_blank">Currículo A4 (Português)</a>
+                &nbsp;|&nbsp;
+                <a href="curriculo_douglas_nunes_en.html" target="_blank">Resume A4 (English)</a>
             </p>
         </div>
     </footer>
 
-    <!-- TOAST -->
-    <div id="toastBubble" class="toast-bubble">E-mail copiado para a área de transferência!</div>
+    <div id="toastBubble" class="toast-bubble">E-mail copiado.</div>
 
     <script>
-        // Limpa resíduos de tema anterior do localStorage para garantir renderização dark consistente
-        try { localStorage.removeItem('theme'); } catch(e) {}
+        try { localStorage.removeItem('theme'); } catch (e) {}
 
-        // COPIAR E-MAIL COM FEEDBACK
         function copyContactEmail(email) {
             navigator.clipboard.writeText(email).then(() => {
                 const toast = document.getElementById('toastBubble');
                 toast.classList.add('active');
                 setTimeout(() => {
                     toast.classList.remove('active');
-                }, 3000);
+                }, 2600);
             });
         }
 
-        // HERO INTERACTIVE NETWORK GRAPH ANIMATION
         function initHeroNetworkGraph() {
             const canvas = document.getElementById('heroGraphCanvas');
             if (!canvas) return;
             const ctx = canvas.getContext('2d');
             let width, height;
             let particles = [];
-            const particleCount = 42;
+            const particleCount = 36;
             const maxDistance = 125;
-            
-            let mouse = { x: null, y: null, radius: 140 };
+
+            let mouse = { x: null, y: null, radius: 130 };
 
             window.addEventListener('mousemove', (e) => {
                 const rect = canvas.getBoundingClientRect();
@@ -2085,16 +1881,16 @@
             resize();
             window.addEventListener('resize', resize);
 
-            const colors = ['#3b82f6', '#8b5cf6', '#10b981', '#60a5fa'];
+            const colors = ['#52525b', '#71717a', '#a1a1aa', '#3f3f46'];
 
             class Particle {
                 constructor() {
                     this.x = Math.random() * width;
                     this.y = Math.random() * height;
-                    this.vx = (Math.random() - 0.5) * 0.65;
-                    this.vy = (Math.random() - 0.5) * 0.65;
-                    this.radius = Math.random() * 2 + 1.8;
-                    this.colorIndex = Math.floor(Math.random() * 4);
+                    this.vx = (Math.random() - 0.5) * 0.5;
+                    this.vy = (Math.random() - 0.5) * 0.5;
+                    this.radius = Math.random() * 1.6 + 1.4;
+                    this.colorIndex = Math.floor(Math.random() * colors.length);
                 }
 
                 update() {
@@ -2108,10 +1904,10 @@
                         const dx = mouse.x - this.x;
                         const dy = mouse.y - this.y;
                         const dist = Math.sqrt(dx * dx + dy * dy);
-                        if (dist < mouse.radius) {
+                        if (dist > 0 && dist < mouse.radius) {
                             const force = (mouse.radius - dist) / mouse.radius;
-                            this.x -= (dx / dist) * force * 1.6;
-                            this.y -= (dy / dist) * force * 1.6;
+                            this.x -= (dx / dist) * force * 1.3;
+                            this.y -= (dy / dist) * force * 1.3;
                         }
                     }
                 }
@@ -2141,11 +1937,11 @@
                         const dist = Math.sqrt(dx * dx + dy * dy);
 
                         if (dist < maxDistance) {
-                            const alpha = (1 - dist / maxDistance) * 0.38;
+                            const alpha = (1 - dist / maxDistance) * 0.22;
                             ctx.beginPath();
                             ctx.moveTo(particles[i].x, particles[i].y);
                             ctx.lineTo(particles[j].x, particles[j].y);
-                            ctx.strokeStyle = `rgba(59, 130, 246, ${alpha})`;
+                            ctx.strokeStyle = `rgba(212, 212, 216, ${alpha})`;
                             ctx.lineWidth = 1;
                             ctx.stroke();
                         }
@@ -2157,7 +1953,6 @@
             animate();
         }
 
-        // FILTROS INTERATIVOS POR ÁREA DE ATUAÇÃO
         function initAreaFilters() {
             const buttons = document.querySelectorAll('.area-filter-btn');
             const fields = document.querySelectorAll('.area-field');
@@ -2169,7 +1964,6 @@
                 });
             }
 
-            // Exibe a área inicialmente ativa
             const activeBtn = document.querySelector('.area-filter-btn.active') || buttons[0];
             if (activeBtn) {
                 applyFilter(activeBtn.getAttribute('data-target'));
@@ -2179,14 +1973,12 @@
                 btn.addEventListener('click', () => {
                     buttons.forEach(b => b.classList.remove('active'));
                     btn.classList.add('active');
-                    const target = btn.getAttribute('data-target');
-                    applyFilter(target);
+                    applyFilter(btn.getAttribute('data-target'));
                 });
             });
         }
-        initAreaFilters();
 
-        // Initialize graph network
+        initAreaFilters();
         initHeroNetworkGraph();
     </script>
 </body>

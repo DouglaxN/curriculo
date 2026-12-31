@@ -3,13 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Curriculum Vitae - Douglas Nunes da Silva</title>
+    <title>Curriculo - Douglas Nunes da Silva</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <style>
         :root {
-            --primary: #090d16;
+            --primary: #0f172a;
             --accent: #1d4ed8;
             --accent-soft: #eff6ff;
             --text-main: #334155;
@@ -27,7 +27,7 @@
 
         @page {
             size: A4 portrait;
-            margin: 4.5mm 8mm;
+            margin: 5.5mm 9mm;
         }
 
         body {
@@ -35,14 +35,13 @@
             color: var(--text-main);
             background-color: #f1f5f9;
             line-height: 1.32;
-            font-size: 8.8pt;
+            font-size: 8.6pt;
             -webkit-print-color-adjust: exact;
             print-color-adjust: exact;
         }
 
-        /* TOOLBAR PARA NAVEGADOR */
         .screen-toolbar {
-            background: #090d16;
+            background: #0f172a;
             color: #ffffff;
             padding: 9px 20px;
             margin-bottom: 18px;
@@ -59,13 +58,12 @@
         }
 
         .toolbar-link {
-            color: #94a3b8;
+            color: #cbd5e1;
             text-decoration: none;
             display: inline-flex;
             align-items: center;
-            gap: 7px;
+            gap: 6px;
             font-weight: 600;
-            transition: color 0.2s;
         }
 
         .toolbar-link:hover {
@@ -76,11 +74,6 @@
             display: flex;
             align-items: center;
             gap: 14px;
-        }
-
-        .toolbar-caption {
-            color: #64748b;
-            font-size: 8pt;
         }
 
         .print-btn {
@@ -95,42 +88,37 @@
             align-items: center;
             gap: 6px;
             cursor: pointer;
-            transition: all 0.2s;
-            box-shadow: 0 2px 8px rgba(37, 99, 235, 0.35);
         }
 
         .print-btn:hover {
             background: #1d4ed8;
-            transform: translateY(-1px);
         }
 
-        /* RESUME CONTAINER */
         .resume-page {
             max-width: 210mm;
             margin: 0 auto 20px auto;
             background: #ffffff;
-            padding: 10px 14px;
+            padding: 14px 18px;
             box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
-            border-radius: 8px;
+            border-radius: 6px;
         }
 
-        /* HEADER */
         .header {
-            padding-bottom: 5px;
+            padding-bottom: 5.5px;
             border-bottom: 1.5px solid var(--border);
-            margin-bottom: 5px;
+            margin-bottom: 6px;
         }
 
         .name {
-            font-size: 18pt;
+            font-size: 17.5pt;
             font-weight: 800;
             color: var(--primary);
-            letter-spacing: -0.5px;
+            letter-spacing: -0.4px;
             line-height: 1.1;
         }
 
         .role-tagline {
-            font-size: 9.2pt;
+            font-size: 9.1pt;
             font-weight: 600;
             color: var(--accent);
             margin-top: 2px;
@@ -142,56 +130,28 @@
         .badge {
             background-color: var(--accent-soft);
             color: var(--accent);
-            padding: 1px 7px;
-            border-radius: 9999px;
-            font-size: 7.8pt;
+            padding: 1px 6px;
+            border-radius: 4px;
+            font-size: 7.5pt;
             font-weight: 700;
             border: 1px solid #bfdbfe;
-        }
-
-        .badge-prod {
-            background-color: #ecfdf5;
-            color: #047857;
-            border: 1px solid #a7f3d0;
-            padding: 0.5px 4.5px;
-            border-radius: 9999px;
-            font-size: 6.2pt;
-            font-weight: 700;
-            display: inline-block;
-            vertical-align: middle;
-            margin-left: 2px;
-            letter-spacing: 0.2px;
-        }
-
-        .badge-homolog {
-            background-color: #fffbeb;
-            color: #b45309;
-            border: 1px solid #fde68a;
-            padding: 0.5px 4.5px;
-            border-radius: 9999px;
-            font-size: 6.2pt;
-            font-weight: 700;
-            display: inline-block;
-            vertical-align: middle;
-            margin-left: 2px;
-            letter-spacing: 0.2px;
         }
 
         .contacts-grid {
             display: flex;
             flex-wrap: wrap;
-            gap: 4px 7px;
+            gap: 4px 5px;
             margin-top: 5px;
-            font-size: 8.2pt;
+            font-size: 7.55pt;
         }
 
         .contact-item {
             display: inline-flex;
             align-items: center;
-            gap: 4px;
+            gap: 3.5px;
             background: #f8fafc;
             border: 1px solid #e2e8f0;
-            padding: 1.5px 6px;
+            padding: 1.5px 5.5px;
             border-radius: 4px;
             color: var(--text-muted);
         }
@@ -210,95 +170,99 @@
             width: 11px;
             height: 11px;
             stroke: var(--accent);
-            stroke-width: 2.2;
+            stroke-width: 2.1;
             fill: none;
             flex-shrink: 0;
         }
 
-        /* SECTION */
         .section {
-            margin-bottom: 3.5px;
+            margin-bottom: 5.5px;
         }
 
         .section-title {
             display: flex;
             align-items: center;
             gap: 5px;
-            font-size: 9.4pt;
+            font-size: 9pt;
             font-weight: 800;
             color: var(--primary);
             text-transform: uppercase;
-            letter-spacing: 0.7px;
-            margin-bottom: 3px;
+            letter-spacing: 0.6px;
+            margin-bottom: 3.5px;
             padding-bottom: 1.5px;
             border-bottom: 1.2px solid var(--border);
         }
 
         .section-icon {
-            width: 12px;
-            height: 12px;
+            width: 11.5px;
+            height: 11.5px;
             stroke: var(--accent);
             fill: none;
-            stroke-width: 2.4;
+            stroke-width: 2.2;
         }
 
         .summary-text {
             color: var(--text-main);
             text-align: justify;
             line-height: 1.32;
-            background: linear-gradient(90deg, #f8fafc 0%, #ffffff 100%);
+            background-color: var(--card-bg);
             border-left: 3px solid var(--accent);
             border-top: 1px solid #f1f5f9;
             border-right: 1px solid #f1f5f9;
             border-bottom: 1px solid #f1f5f9;
-            padding: 3.5px 8px;
-            border-radius: 0 5px 5px 0;
-            font-size: 8.2pt;
+            padding: 4px 8px;
+            border-radius: 0 4px 4px 0;
+            font-size: 8.1pt;
         }
 
-        /* EXPERIENCE */
         .exp-item {
-            margin-bottom: 4px;
+            margin-bottom: 4.5px;
             padding-left: 9px;
-            border-left: 1.8px solid var(--border);
+            border-left: 1.6px solid var(--border);
             position: relative;
+        }
+
+        .exp-item:last-child {
+            margin-bottom: 1px;
         }
 
         .exp-item::before {
             content: '';
             position: absolute;
-            left: -4.5px;
+            left: -4px;
             top: 4.5px;
-            width: 7px;
-            height: 7px;
+            width: 6px;
+            height: 6px;
             border-radius: 50%;
             background-color: var(--accent);
-            box-shadow: 0 0 0 1.5px #fff;
+            box-shadow: 0 0 0 1.5px #ffffff;
         }
 
         .exp-header {
             display: flex;
             justify-content: space-between;
             align-items: baseline;
+            gap: 8px;
         }
 
         .exp-org {
-            font-size: 8.9pt;
+            font-size: 8.7pt;
             font-weight: 700;
             color: var(--text-dark);
         }
 
         .exp-date {
-            font-size: 7.8pt;
+            font-size: 7.7pt;
             font-weight: 600;
             color: var(--text-muted);
+            white-space: nowrap;
         }
 
         .exp-role {
-            font-size: 8.3pt;
+            font-size: 8pt;
             font-weight: 600;
             color: var(--accent);
-            margin-bottom: 1px;
+            margin-bottom: 1.5px;
         }
 
         .bullet-list {
@@ -308,12 +272,16 @@
 
         .bullet-list li {
             position: relative;
-            padding-left: 11px;
-            margin-bottom: 1px;
+            padding-left: 10px;
+            margin-bottom: 1.5px;
             color: var(--text-main);
             text-align: justify;
-            font-size: 8pt;
-            line-height: 1.25;
+            font-size: 7.9pt;
+            line-height: 1.26;
+        }
+
+        .bullet-list li:last-child {
+            margin-bottom: 0;
         }
 
         .bullet-list li::before {
@@ -324,16 +292,10 @@
             font-weight: bold;
         }
 
-        .bullet-list strong {
-            color: var(--text-dark);
-            font-weight: 600;
-        }
-
-        /* PROJECTS */
         .projects-grid {
             display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 4px;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 4.5px;
             margin-top: 2px;
         }
 
@@ -341,38 +303,31 @@
             background-color: var(--card-bg);
             border: 1px solid var(--border);
             border-top: 2px solid var(--accent);
-            border-radius: 5px;
-            padding: 3.5px 6px;
+            border-radius: 4px;
+            padding: 4.5px 7px;
             display: flex;
             flex-direction: column;
             justify-content: space-between;
-            transition: all 0.2s;
-        }
-
-        .project-card.featured-card {
-            background: linear-gradient(180deg, #f0f7ff 0%, #f8fafc 100%);
-            border-color: #bfdbfe;
-            border-top: 2.2px solid #1d4ed8;
         }
 
         .project-title {
             font-size: 8.2pt;
             font-weight: 700;
             color: var(--text-dark);
-            margin-bottom: 1px;
+            margin-bottom: 1.5px;
         }
 
         .project-desc {
-            font-size: 7.1pt;
+            font-size: 7.4pt;
             color: var(--text-main);
-            margin-bottom: 2.5px;
-            line-height: 1.22;
+            margin-bottom: 3.5px;
+            line-height: 1.25;
         }
 
         .tech-pills {
             display: flex;
             flex-wrap: wrap;
-            gap: 2px;
+            gap: 2.5px;
             margin-top: auto;
         }
 
@@ -380,29 +335,28 @@
             background-color: #ffffff;
             border: 1px solid #cbd5e1;
             color: #1e293b;
-            font-size: 6.4pt;
-            font-weight: 700;
-            padding: 0.5px 3.5px;
+            font-size: 6.5pt;
+            font-weight: 600;
+            padding: 0.5px 4px;
             border-radius: 3px;
         }
 
-        /* SKILLS */
         .skills-box {
             background-color: var(--card-bg);
             border: 1px solid var(--border);
-            border-radius: 5px;
-            padding: 4px 8px;
+            border-radius: 4px;
+            padding: 4.5px 8px;
             display: flex;
             flex-direction: column;
-            gap: 1.5px;
+            gap: 2px;
         }
 
         .skill-line {
             display: flex;
-            font-size: 7.9pt;
+            font-size: 7.8pt;
             line-height: 1.26;
             padding-bottom: 1.5px;
-            border-bottom: 1px dashed #f1f5f9;
+            border-bottom: 1px dashed #e2e8f0;
         }
 
         .skill-line:last-child {
@@ -411,7 +365,7 @@
         }
 
         .skill-cat {
-            width: 145px;
+            width: 152px;
             font-weight: 700;
             color: var(--primary);
             flex-shrink: 0;
@@ -426,7 +380,6 @@
             flex: 1;
         }
 
-        /* EDUCATION */
         .edu-grid {
             display: grid;
             grid-template-columns: 1fr 1fr;
@@ -438,23 +391,24 @@
             border: 1px solid var(--border);
             border-left: 2.5px solid var(--accent);
             border-radius: 4px;
-            padding: 3px 8px;
+            padding: 3.5px 8px;
         }
 
         .edu-title {
-            font-size: 8.4pt;
+            font-size: 8.2pt;
             font-weight: 700;
             color: var(--text-dark);
         }
 
         .edu-inst {
-            font-size: 7.9pt;
+            font-size: 7.6pt;
             color: var(--accent);
             font-weight: 600;
+            margin-top: 0.5px;
         }
 
         .edu-date {
-            font-size: 7.4pt;
+            font-size: 7.3pt;
             color: var(--text-muted);
             margin-top: 0.5px;
         }
@@ -462,7 +416,7 @@
         @media print {
             body {
                 background: #ffffff;
-                font-size: 8.8pt;
+                font-size: 8.6pt;
             }
             .no-print {
                 display: none !important;
@@ -473,8 +427,11 @@
                 width: 100%;
                 max-width: 100%;
                 margin: 0;
+                border-radius: 0;
             }
-            .exp-item {
+            .exp-item,
+            .project-card,
+            .edu-card {
                 page-break-inside: avoid;
             }
         }
@@ -482,18 +439,17 @@
 </head>
 <body>
 
-    <!-- TOOLBAR SUPERIOR PARA TELA (OCULTA AUTOMATICAMENTE NA IMPRESSÃO/PDF) -->
     <div class="screen-toolbar no-print">
         <div class="toolbar-inner">
             <a href="index.html" class="toolbar-link">
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
-                Voltar ao Portfólio Web
+                Voltar ao Portfólio
             </a>
             <div class="toolbar-right">
-                <span class="toolbar-caption">Página Única A4 Oficial</span>
+                <a href="curriculo_douglas_nunes_en.html" class="toolbar-link">English Version</a>
                 <button onclick="window.print()" class="print-btn">
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="6 9 6 2 18 2 18 9"></polyline><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><rect x="6" y="14" width="12" height="8"></rect></svg>
-                    Imprimir / Salvar em PDF
+                    Imprimir / Salvar PDF
                 </button>
             </div>
         </div>
@@ -501,7 +457,6 @@
 
 <div class="resume-page">
 
-    <!-- CABEÇALHO -->
     <header class="header">
         <h1 class="name">Douglas Nunes da Silva</h1>
         <div class="role-tagline">
@@ -533,180 +488,130 @@
         </div>
     </header>
 
-    <!-- SOBRE MIM -->
     <section class="section">
         <h2 class="section-title">
             <svg class="section-icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><polygon points="12 6 12 12 16 14"></polygon></svg>
             Sobre Mim
         </h2>
         <div class="summary-text">
-            Graduando em Tecnologia da Informação (IMD/UFRN) com experiência no desenvolvimento de microsserviços, automação de processos e machine learning na SEFAZ-RN. Atuo também em pesquisa no Centro Multiusuário de Bioinformática (BioME/UFRN), com foco em análise de dados biológicos (RNA-seq) e desenvolvimento de rotinas em R e Linux.
+            Graduando em Tecnologia da Informação no IMD/UFRN e técnico em TI pelo IFRN. Trabalho como Engenheiro de Dados Júnior no projeto HUBBI-IA (IMD/UFRN e Hubbi) e como estagiário de Ciência de Dados e IA na SEFAZ-RN, atuando em pipelines ETL, qualidade de dados, machine learning, MLOps e microsserviços em Python. Também participei de iniciação científica no BioME/UFRN com análise de dados biológicos (RNA-seq) em R e ambiente Linux.
         </div>
     </section>
 
-    <!-- EXPERIÊNCIA -->
     <section class="section">
         <h2 class="section-title">
             <svg class="section-icon" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path></svg>
             Experiência Profissional e de Pesquisa
         </h2>
 
-        <!-- SEFAZ -->
         <div class="exp-item">
             <div class="exp-header">
-                <span class="exp-org">SEFAZ | RN — Secretaria de Estado da Tributação</span>
-                <span class="exp-date">Fev/2026 – Presente</span>
+                <span class="exp-org">IMD / UFRN - Projeto HUBBI-IA (Hubbi Tecnologia / FUNPEC)</span>
+                <span class="exp-date">Nov/2026 - Presente</span>
             </div>
-            <div class="exp-role">Estagiário em Ciência de Dados e Inteligência Artificial (COTIN) — Natal/RN</div>
+            <div class="exp-role">Engenheiro de Dados Júnior (Bolsista) | Natal/RN</div>
             <ul class="bullet-list">
-                <li>Desenvolvimento e sustentação de microsserviços em <strong>Python (Flask)</strong> e <strong>Node.js</strong> para os agentes Odin e EFD em produção, utilizando <strong>RabbitMQ</strong> para mensageria assíncrona, <strong>Redis</strong> para cache e integração via <strong>FastMCP (SSE)</strong> e <strong>LangGraph</strong>.</li>
-                <li>Construção de pipelines de classificação de demandas fiscais com modelos <strong>BERT (PyTorch)</strong> e algoritmos de Machine Learning (<strong>Scikit-Learn e LightGBM</strong>), com rastreamento de experimentos e versionamento de modelos no <strong>MLflow</strong>.</li>
-                <li>Automação de rotinas integradas a Stored Procedures em <strong>PL/SQL (Oracle Database)</strong> para triagem e distribuição de chamados tributários, com monitoramento em tempo real via dashboards em <strong>Streamlit e Plotly</strong>.</li>
-                <li>Implementação do assistente virtual <strong>Talita</strong> no Portal UVT, utilizando busca semântica em documentos com <strong>ChromaDB</strong> e módulo de anonimização de dados sensíveis em conformidade com a LGPD.</li>
+                <li>Coleta, tratamento, limpeza e normalização de dados automotivos e catálogos de fabricantes e distribuidores de autopeças, usando Python, Pandas, Regex e SQL (PostgreSQL).</li>
+                <li>Implementação de conectores, pipelines ETL e rotinas de validação no fluxo de ingestão de dados da empresa parceira, com testes automatizados em pytest e integração em Apache Airflow.</li>
+                <li>Estruturação de bases de dados para modelos de autodiagnóstico veicular e geração de indicadores de qualidade dos dados tratados (completude, validade e consistência).</li>
             </ul>
         </div>
 
-        <!-- UFRN / BioME -->
         <div class="exp-item">
             <div class="exp-header">
-                <span class="exp-org">BioME | UFRN — Centro Multiusuário de Bioinformática</span>
-                <span class="exp-date">Jun/2024 – Ago/2026</span>
+                <span class="exp-org">SEFAZ-RN - Secretaria de Estado da Tributação (COTIN)</span>
+                <span class="exp-date">Fev/2026 - Presente</span>
             </div>
-            <div class="exp-role">Bolsista de Iniciação Científica (PIBIC / PROPESQ) — Natal/RN</div>
+            <div class="exp-role">Estagiário em Ciência de Dados e Inteligência Artificial | Natal/RN</div>
             <ul class="bullet-list">
-                <li><strong>Projeto PIA21320-2023 (Set/2025 – Ago/2026):</strong> Análise de transcriptômica (RNA-seq) e modelagem de redes gênicas usando TreeAndLeaf e redes booleanas, com scripts em R e Shell para automação (Orientador: Prof. Rodrigo Dalmolin).</li>
-                <li><strong>Projeto PIT20207-2022 (Jun/2024 – Jan/2025):</strong> Parametrização, suporte e administração de servidores Linux de alta performance e ferramentas computacionais especializadas para bioinformática (Orientador: Prof. Jorge Estefano).</li>
+                <li>Desenvolvimento e manutenção de microsserviços em Python (Flask) e Node.js para os agentes Odin e EFD em produção, usando RabbitMQ para filas assíncronas, Redis para cache e integração via FastMCP (SSE) e LangGraph.</li>
+                <li>Construção de pipelines de classificação de demandas fiscais com BERT (PyTorch), Scikit-Learn e LightGBM, acompanhando experimentos e versões de modelos no MLflow.</li>
+                <li>Automação de rotinas ligadas a Stored Procedures em PL/SQL (Oracle Database) para triagem e distribuição de chamados tributários, com acompanhamento via dashboards em Streamlit e Plotly.</li>
+                <li>Desenvolvimento do assistente virtual Talita no Portal UVT, com busca semântica em documentos fiscais no ChromaDB e módulo de anonimização de dados sensíveis para atender à LGPD.</li>
             </ul>
         </div>
 
-        <!-- LBMG -->
         <div class="exp-item">
             <div class="exp-header">
-                <span class="exp-org">LBMG | UFRN — Laboratório de Biologia Molecular e Genômica</span>
-                <span class="exp-date">Mar/2024 – Ago/2025</span>
+                <span class="exp-org">BioME / UFRN - Centro Multiusuário de Bioinformática</span>
+                <span class="exp-date">Jun/2024 - Ago/2026</span>
             </div>
-            <div class="exp-role">Suporte Técnico e Desenvolvimento Web — Natal/RN</div>
+            <div class="exp-role">Bolsista de Iniciação Científica (PIBIC / PROPESQ) | Natal/RN</div>
             <ul class="bullet-list">
-                <li>Desenvolvimento e manutenção do portal e aplicações web do laboratório utilizando PHP (Laravel), JavaScript e MySQL.</li>
-                <li>Montagem, manutenção preventiva e configuração de computadores e apoio aos pesquisadores do laboratório.</li>
-            </ul>
-        </div>
-
-        <!-- AQUATEC -->
-        <div class="exp-item" style="margin-bottom: 2px;">
-            <div class="exp-header">
-                <span class="exp-org">AQUATEC Ltda.</span>
-                <span class="exp-date">Fev/2021 – Jan/2022</span>
-            </div>
-            <div class="exp-role">Estágio Técnico de Informática (IFRN/CANG) — Canguaretama/RN</div>
-            <ul class="bullet-list">
-                <li>Atendimento técnico, suporte a hardware e sistemas operacionais, e acompanhamento de rotinas em banco de dados.</li>
+                <li>Projeto PIA21320-2023 (Set/2025 - Ago/2026): análise de dados de transcriptômica (RNA-seq) e modelagem de redes gênicas com TreeAndLeaf e redes booleanas, usando scripts em R e Shell para automação (Orientador: Prof. Rodrigo Dalmolin).</li>
+                <li>Projeto PIT20207-2022 (Jun/2024 - Jan/2025): configuração, suporte e administração de servidores Linux de alto desempenho e ferramentas computacionais para bioinformática (Orientador: Prof. Jorge Estefano).</li>
             </ul>
         </div>
     </section>
 
-    <!-- PROJETOS -->
     <section class="section">
         <h2 class="section-title">
             <svg class="section-icon" viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
             Projetos Desenvolvidos
         </h2>
         <div class="projects-grid">
-            <!-- ARQUITETURA MULTIAGENTES (PRINCIPAL - SPAN 2) -->
-            <div class="project-card featured-card" style="grid-column: span 2;">
-                <div class="project-title">
-                    Arquitetura Multiagentes (Core MAS & FastMCP)
-                    <span class="badge-prod">Produção</span>
-                </div>
+            <div class="project-card">
+                <div class="project-title">Pipelines e Catálogo Automotivo (HUBBI-IA)</div>
                 <div class="project-desc">
-                    Plataforma de microsserviços em Python e LangGraph integrada a servidor FastMCP (SSE), mensageria com RabbitMQ, cache em Redis e telemetria no MLflow.
+                    Extração, padronização e validação de catálogos de autopeças de fabricantes e distribuidores, gerando bases estruturadas e indicadores de qualidade de dados.
                 </div>
                 <div class="tech-pills">
-                    <span class="pill">Flask-RESTX</span>
+                    <span class="pill">Python</span>
+                    <span class="pill">Pandas</span>
+                    <span class="pill">PostgreSQL</span>
+                    <span class="pill">Regex</span>
+                    <span class="pill">RapidFuzz</span>
+                    <span class="pill">pytest</span>
+                    <span class="pill">Airflow</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-title">Arquitetura Multiagentes (Core MAS e FastMCP)</div>
+                <div class="project-desc">
+                    Plataforma de microsserviços em Python e LangGraph integrada a servidor FastMCP (SSE), mensageria com RabbitMQ, cache em Redis e registro de experimentos no MLflow.
+                </div>
+                <div class="tech-pills">
+                    <span class="pill">Flask</span>
                     <span class="pill">LangGraph</span>
-                    <span class="pill">FastMCP (SSE)</span>
-                    <span class="pill">Redis</span>
+                    <span class="pill">FastMCP</span>
                     <span class="pill">RabbitMQ</span>
+                    <span class="pill">Redis</span>
                     <span class="pill">MLflow</span>
                     <span class="pill">Docker</span>
                 </div>
             </div>
 
-            <!-- ODIN AGENT (SPAN 1) -->
             <div class="project-card">
-                <div class="project-title">
-                    Agente Odin (Atendimento)
-                    <span class="badge-prod">Produção</span>
-                </div>
+                <div class="project-title">Agente EFD (Consultor SPED)</div>
                 <div class="project-desc">
-                    Assistente corporativo para auditores fiscais integrado ao Mattermost e WhatsApp (Node.js/Baileys), com consultas automatizadas e integração via FastMCP.
+                    Consultor tributário em Escrituração Fiscal Digital (EFD/ICMS) com grafos de decisão em LangGraph e busca semântica em legislação no ChromaDB.
                 </div>
                 <div class="tech-pills">
-                    <span class="pill">WebSockets</span>
-                    <span class="pill">Node.js</span>
-                    <span class="pill">FastMCP</span>
-                    <span class="pill">Tavily</span>
-                    <span class="pill">Mattermost</span>
-                </div>
-            </div>
-
-            <!-- EFD AGENT (SPAN 1) -->
-            <div class="project-card">
-                <div class="project-title">
-                    Agente EFD (Consultor SPED)
-                    <span class="badge-prod">Produção</span>
-                </div>
-                <div class="project-desc">
-                    Consultor tributário em Escrituração Fiscal Digital (EFD/ICMS) com grafos de decisão em LangGraph, busca semântica em ChromaDB e fundamentação oficial.
-                </div>
-                <div class="tech-pills">
-                    <span class="pill">StateGraph</span>
-                    <span class="pill">ChromaDB</span>
-                    <span class="pill">SPED/EFD</span>
-                    <span class="pill">ICMS</span>
                     <span class="pill">Python</span>
+                    <span class="pill">LangGraph</span>
+                    <span class="pill">ChromaDB</span>
+                    <span class="pill">RAG</span>
+                    <span class="pill">SPED/EFD</span>
                 </div>
             </div>
 
-            <!-- TALITA AGENT (SPAN 1) -->
             <div class="project-card">
-                <div class="project-title">
-                    Agente Talita (Portal UVT)
-                    <span class="badge-homolog">Portal UVT · Homolog</span>
-                </div>
+                <div class="project-title">Agente Talita (Portal UVT)</div>
                 <div class="project-desc">
-                    Assistente virtual para atendimento ao contribuinte no Portal UVT, com busca em documentos fiscais via ChromaDB e processamento estruturado de arquivos.
+                    Assistente virtual para atendimento ao contribuinte no Portal UVT, com busca semântica em documentos fiscais via ChromaDB, embeddings e anonimização de dados (LGPD).
                 </div>
                 <div class="tech-pills">
-                    <span class="pill">Portal UVT</span>
+                    <span class="pill">Python</span>
                     <span class="pill">ChromaDB</span>
                     <span class="pill">FastEmbed</span>
-                    <span class="pill">DeepSeek</span>
-                    <span class="pill">Legislação</span>
-                </div>
-            </div>
-
-            <!-- SOFIA AGENT (SPAN 1) -->
-            <div class="project-card">
-                <div class="project-title">
-                    Agente Sofia (Postos Fiscais)
-                    <span class="badge-homolog">Em Desenvolvimento</span>
-                </div>
-                <div class="project-desc">
-                    Bot no Telegram para motoristas nos postos fiscais, com leitura de NF-e por QR Code (pyzbar), validação em banco Oracle (SIGAT) e validação geográfica.
-                </div>
-                <div class="tech-pills">
-                    <span class="pill">Telegram</span>
-                    <span class="pill">Oracle SIGAT</span>
-                    <span class="pill">pyzbar</span>
-                    <span class="pill">gTTS</span>
-                    <span class="pill">Haversine</span>
+                    <span class="pill">RAG</span>
+                    <span class="pill">LGPD</span>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- HABILIDADES -->
     <section class="section">
         <h2 class="section-title">
             <svg class="section-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
@@ -715,32 +620,31 @@
         <div class="skills-box">
             <div class="skill-line">
                 <span class="skill-cat">Linguagens</span>
-                <span class="skill-items">Python, Node.js (JavaScript), R, PL/SQL, SQL, Shell Script (Bash)</span>
+                <span class="skill-items">Python, SQL, PL/SQL, R, Shell Script (Bash), JavaScript (Node.js)</span>
             </div>
             <div class="skill-line">
-                <span class="skill-cat">Machine Learning & MLOps</span>
-                <span class="skill-items">PyTorch, Hugging Face (BERT), Scikit-Learn, LightGBM, XGBoost, Otimização Bayesiana, Embeddings Densos, MLflow</span>
+                <span class="skill-cat">Engenharia de Dados e ETL</span>
+                <span class="skill-items">Pandas, NumPy, Regex, RapidFuzz, Apache Airflow, Qualidade de Dados, Jupyter, Matplotlib, Seaborn</span>
             </div>
             <div class="skill-line">
-                <span class="skill-cat">Sistemas Inteligentes & NLP</span>
-                <span class="skill-items">LangGraph, FastMCP, ChromaDB, Processamento de Linguagem Natural, Anonimização LGPD, Busca Semântica</span>
+                <span class="skill-cat">Machine Learning e MLOps</span>
+                <span class="skill-items">PyTorch, Hugging Face (BERT), Scikit-Learn, LightGBM, XGBoost, Sentence-Transformers, Otimização Bayesiana, MLflow</span>
             </div>
             <div class="skill-line">
-                <span class="skill-cat">Backend & Dashboards</span>
-                <span class="skill-items">Flask, Flask-RESTX (Swagger), Express.js, Streamlit, Plotly Express, APIs RESTful, Pydantic, SQLAlchemy, WebSockets</span>
+                <span class="skill-cat">NLP e Sistemas Inteligentes</span>
+                <span class="skill-items">LangGraph, FastMCP (SSE), ChromaDB, RAG, Busca Semântica, NLTK, Anonimização LGPD</span>
             </div>
             <div class="skill-line">
-                <span class="skill-cat">Bancos, Cache & Filas</span>
-                <span class="skill-items">Oracle Database (PL/SQL, Concorrência), PostgreSQL, Redis, RabbitMQ (AMQP), SQLite, ChromaDB</span>
+                <span class="skill-cat">Bancos, Filas e APIs</span>
+                <span class="skill-items">PostgreSQL, Oracle Database (PL/SQL), Redis, RabbitMQ (AMQP), SQLite, FastAPI, Flask-RESTX (Swagger), Pydantic, SQLAlchemy, Streamlit, Plotly</span>
             </div>
             <div class="skill-line">
-                <span class="skill-cat">DevOps, Automação & Bio</span>
-                <span class="skill-items">Docker, Docker Compose, Kubernetes, Selenium Headless, Visão Computacional (pyzbar), Transcriptômica (RNA-seq), Git</span>
+                <span class="skill-cat">DevOps, Testes e Bio</span>
+                <span class="skill-items">Docker, Docker Compose, Kubernetes, Git, GitLab CI/CD, Linux, pytest, Ruff, Selenium, RNA-seq</span>
             </div>
         </div>
     </section>
 
-    <!-- FORMAÇÃO -->
     <section class="section" style="margin-bottom: 0;">
         <h2 class="section-title">
             <svg class="section-icon" viewBox="0 0 24 24"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c3 3 9 3 12 0v-5"></path></svg>
@@ -749,13 +653,13 @@
         <div class="edu-grid">
             <div class="edu-card">
                 <div class="edu-title">Bacharelado em Tecnologia da Informação</div>
-                <div class="edu-inst">Instituto Metrópole Digital — Universidade Federal do RN (IMD/UFRN)</div>
-                <div class="edu-date">Fevereiro de 2024 – Em andamento</div>
+                <div class="edu-inst">Instituto Metrópole Digital, Universidade Federal do RN (IMD/UFRN)</div>
+                <div class="edu-date">Fevereiro de 2024 - Em andamento</div>
             </div>
             <div class="edu-card">
                 <div class="edu-title">Técnico em Tecnologia da Informação</div>
                 <div class="edu-inst">Instituto Federal de Educação, Ciência e Tecnologia do RN (IFRN)</div>
-                <div class="edu-date">Fevereiro de 2017 – Dezembro de 2021 (Integrado)</div>
+                <div class="edu-date">Fevereiro de 2017 - Dezembro de 2021 (Integrado)</div>
             </div>
         </div>
     </section>
